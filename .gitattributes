@@ -7,6 +7,7 @@ simulation/px4_sitl/verify_px4_run.py -text
 safety/state_machine.py -text
 simulation/mission_command_adapter.py -text
 *.png binary
+*.gif binary
 *.pdf binary
 configs/vision.json -text
 qualification/rule_cases.py -text

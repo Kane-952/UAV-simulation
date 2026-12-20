@@ -2,6 +2,10 @@
 
 ## Project records
 
+The original competition team contributed the airframe study, inspection experiments, test analysis and presentation. The public edition adds offline regression checks, interactive trace review, a qualification register and procurement comparisons.
+
+The [campus demonstration](docs/assets/inspection.gif) uses six time-compressed excerpts from the team’s Gazebo recording. The scorecard alongside it summarizes the separate [five default-world missions](reports/missions.csv). The layout and plate drawings come from the engineering design study.
+
 - [Milestone extracts](evidence/milestones.json) preserve dates, source filenames and archive fingerprints from the 2026 competition project. Large submission documents and personal registration material stay outside this repository.
 - [Nine original attempts](evidence/attempts.json) include two failed smoke tests, one passed smoke test, one failed inspection, three passed inspections and two passed fault cases. Five accepted mission folders contain the telemetry and events used for software verification.
 - The telemetry retains the original SITL sample values. The export removes machine and connection details from connection events and output paths from AI completion events. The two safety-adapter events retain the source fingerprints needed for replay. Each run includes a reduced metadata record and the freshness description. The [manifest](evidence/manifest.json) covers these exported bytes, the policy source, test expectations, detector configuration and frozen inputs.

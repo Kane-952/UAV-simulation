@@ -9,7 +9,9 @@
   const dec = (v, n = 2) => Number(v).toFixed(n);
   const sum = (rows, field) => rows.reduce((n, row) => n + Number(row[field]), 0);
   const tag = (v, ok) => `<span class="tag${ok ? '' : ' alert'}">${esc(v)}</span>`;
-  const link = (path, name) => `<a href="../${esc(path)}" target="_blank" rel="noopener">${esc(name)}</a>`;
+  const source = location.hostname.endsWith('.github.io')
+    ? 'https://github.com/Kane-952/uav-engineering-qualification/blob/main/' : '../';
+  const link = (path, name) => `<a href="${source}${esc(path)}" target="_blank" rel="noopener">${esc(name)}</a>`;
   const head = (title, subtitle, right = '') =>
     `<div class="heading"><div><h1>${title}</h1><p>${subtitle}</p></div>${right}</div>`;
   const choices = (name, items, index) =>
@@ -217,7 +219,7 @@
       '<div class="grid">' + box('两种采集端，同一套地面推理',
         '<h3>01　现有电脑 + USB 或内置摄像头</h3><p>按提示依次拍摄 P1、P2、P3，程序存储三张 JPEG 和一份会话清单。</p>' +
         '<h3 class="note">02　Raspberry Pi Zero 2 W + Camera Module 3</h3><p>通过 CSI 连接模块，树莓派负责采集，将整个会话目录复制到电脑。</p>' +
-        '<p class="note"><a href="../hardware/B01-R1-fit.pdf" target="_blank" rel="noopener">A4 纸样</a> · <a href="../hardware/B01-R1.stl" download>底板 STL</a> · <a href="../hardware/B01-R1.dxf" download>DXF</a> · <a href="../hardware/bench-bom.csv">台架物料表</a></p><h3 class="note">交接与验收</h3><p>校验来源、序号、文件指纹和图像解码，运行 CPU 模型并生成带框报告。文件联调已复现 1、2、0 个候选，实物相机验证登记为 Q15。</p>' +
+        '<p class="note">' + [link('hardware/B01-R1-fit.pdf','A4 纸样'), link('hardware/B01-R1.stl','底板 STL'), link('hardware/B01-R1.dxf','DXF'), link('hardware/bench-bom.csv','台架物料表')].join(' · ') + '</p><h3 class="note">交接与验收</h3><p>校验来源、序号、文件指纹和图像解码，运行 CPU 模型并生成带框报告。文件联调已复现 1、2、0 个候选，实物相机验证登记为 Q15。</p>' +
         `<p class="note">${link('docs/hardware.md','接线与运行指南')} · ${link('program/bench-form.csv','记录表')} · ${link('evidence/bench_smoke.json','文件自检')}</p>`) +
       box('模块化机体设计', '<a target="_blank" rel="noopener" href="assets/airframe.png"><img src="assets/airframe.png" alt="460 mm 四旋翼方案"></a>') +
       '</div>' + metrics([[dec(base.total_g)+' g','整机质量预算'],[dec(base.headroom_g)+' g','剩余质量空间'],
@@ -273,6 +275,9 @@
     });
     pages[active]();
     window.scrollTo(0,0);
+  }
+  if (source.startsWith('https:')) {
+    document.querySelector('.date').innerHTML = '<a href="https://github.com/Kane-952/uav-engineering-qualification">GitHub ↗</a>　2026.12.20';
   }
   window.addEventListener('hashchange',go);
   go();

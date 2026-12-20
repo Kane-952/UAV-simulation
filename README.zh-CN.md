@@ -1,10 +1,37 @@
 # 无人机巡检系统｜工程验证与交付
 
-[English](README.md) · [英文状态页](docs/status.md) · [五种采购方案](docs/aircraft.zh-CN.md) · [相机接线与采集](docs/hardware.md)
+**[在线回放](https://kane-952.github.io/uav-engineering-qualification/#flight)** · [English](README.md) · [英文状态页](docs/status.md) · [五种采购方案](docs/aircraft.zh-CN.md) · [相机接线与采集](docs/hardware.md)
 
 项目从校园与园区巡检任务出发，串联飞行控制、车辆检测、可拆任务舱设计和整机验证。**5 次通过验收的 PX4 软件在环任务共通过 128 项检查**，包括 3 次常规巡检、1 次 AI 故障返航和 1 次低电量返航。
 
-![三条任务的地面航迹与相对高度](docs/assets/flight-zh.png)
+![校园巡检仿真，从起飞、航点悬停到返航降落](docs/assets/inspection.gif)
+
+*左侧为 Gazebo 校园场景录屏节选，右侧汇总另行在默认场景中完成的 5 次任务验收结果。*
+
+## 一次航点中断如何定位和复测
+
+首次巡检在第一个航点中断，检测程序已经写出了结果。任务程序从批次顶层读取样本编号，实际编号保存在第一条图像记录中。修正读取位置并校验样本和任务编号后，常规巡检从 **17/24 项通过，提升到连续 3 次各 24/24 项通过**。[查看故障原始记录与修复](docs/incident.md) · [查看系统联调与返航时间线](docs/integration.md)
+
+![常规巡检、AI 故障与低电量返航的航迹和高度](docs/assets/flight-zh.png)
+
+[切换任务查看返航时刻](https://kane-952.github.io/uav-engineering-qualification/#flight) · [核对 128 项检查](reports/checks.csv) · [追踪 16 项验收标准](https://kane-952.github.io/uav-engineering-qualification/#quality)
+
+## 从仿真到样机方案
+
+| 460 mm 机体布局 | 可拆卸任务舱基板 |
+|:---:|:---:|
+| ![机体布局图](docs/assets/airframe.png) | ![基板开窗设计](docs/assets/plate.png) |
+
+基板开窗后，计算质量从 38.62 g 降至 20.78 g，**减重 17.84 g（46.20%）**。[24 行分层物料表](reports/bom.csv)单独核算任务舱。可查看[安装接口](docs/assets/interface.png)、[台架底板三维模型](hardware/B01-R1.stl)及[五种整机采购方案](https://kane-952.github.io/uav-engineering-qualification/#supply)。
+
+<details>
+<summary>展开研发排期，查看 9 个工作包、10 项交接和 3 种资源与延期情景</summary>
+
+![变更评审排期图](docs/assets/schedule.svg)
+
+[比较交付日](https://kane-952.github.io/uav-engineering-qualification/#plan) · [接口表](program/interfaces.csv) · [风险清单](program/risks.csv) · [第一周英文周报](docs/week-1.md) · [第二周英文周报](docs/week-2.md)
+
+</details>
 
 ## 先看一次任务
 
@@ -16,7 +43,7 @@
 python -I -S -B verify.py
 ```
 
-程序核验 49 个冻结文件，重放任务和安全逻辑，再检查报表、图纸和网页数据。原仿真采用 PX4 v1.17.0、Gazebo `gz_x500` 和 `default` 场景。航点触发离线推理，每个航点使用预先指定的测试图像。
+程序执行 110 项自动化测试，核验 49 个冻结文件，重放任务和安全逻辑，再检查报表、图纸和网页数据。原仿真采用 PX4 v1.17.0、Gazebo `gz_x500` 和 `default` 场景。航点触发离线推理，每个航点使用预先指定的测试图像。
 
 | 工程问题 | 结论 | 证据 |
 |---|---|---|

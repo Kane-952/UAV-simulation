@@ -1,14 +1,41 @@
 # UAV Inspection | Engineering Qualification
 
-[中文说明](README.zh-CN.md) · [Qualification update](docs/status.md) · [Program plan](docs/program.md) · [Physical build options](docs/aircraft.zh-CN.md)
+**[Open interactive replay](https://kane-952.github.io/uav-engineering-qualification/#flight)** · [中文说明](README.zh-CN.md) · [Qualification update](docs/status.md) · [Program plan](docs/program.md) · [Physical build options](docs/aircraft.zh-CN.md)
 
 A modular quadrotor inspection project links PX4 mission logs, vehicle detection, hardware sizing and build decisions. **Five accepted software-in-the-loop missions passed 128 checks.** The recorded runs include three inspections and two early returns triggered by AI failure and low energy.
 
+![PX4 x500 taking off, inspecting the campus and returning in Gazebo](docs/assets/inspection.gif)
+
+*Left · Gazebo campus demonstration, edited for time. Right · Acceptance results from five separate runs in the default world.*
+
+## Follow one issue from failure to acceptance
+
+The first inspection stopped at WP1 even though the detector had written a result. The reader expected an image ID on the batch itself. Reading the single result and checking both sample and mission IDs brought the inspection from **17/24 to 24/24 checks in three consecutive repeats**. [See the original payload and fix](docs/incident.md) · [Trace the integration](docs/integration.md)
+
 ![Ground tracks and altitude traces from the original PX4 missions](docs/assets/flight.svg)
+
+[Compare return times](https://kane-952.github.io/uav-engineering-qualification/#flight) · [Inspect 128 checks](reports/checks.csv) · [Review the 16 acceptance criteria](https://kane-952.github.io/uav-engineering-qualification/#quality)
+
+## From simulation to build planning
+
+| 460 mm aircraft concept | Removable camera pod plate |
+|:---:|:---:|
+| ![Airframe layout](docs/assets/airframe.png) | ![Plate geometry](docs/assets/plate.png) |
+
+Two cutouts reduce calculated plate mass by **17.84 g (46.20%)**. The [24-line BOM](reports/bom.csv) accounts for the payload separately. Explore the [mounting interface](docs/assets/interface.png), [3D bench carrier](hardware/B01-R1.stl) and [five aircraft options](https://kane-952.github.io/uav-engineering-qualification/#supply).
+
+<details>
+<summary>Program review · 9 work packages, 10 handoffs and 3 staffing or delay scenarios</summary>
+
+![Review schedule with dependencies](docs/assets/schedule.svg)
+
+[Compare schedules](https://kane-952.github.io/uav-engineering-qualification/#plan) · [Check interfaces](program/interfaces.csv) · [Review risks](program/risks.csv) · [Week 1](docs/week-1.md) · [Week 2](docs/week-2.md)
+
+</details>
 
 ## Replay the evidence
 
-Download or clone the repository. Open [docs/index.html](docs/index.html) locally in a modern browser. Select a run, jump to a waypoint event or compare the fault and return times. The six views also cover review staffing, open risks, model changes, mechanical design and procurement. The interface is in Chinese.
+For offline review, download or clone the repository. Open [docs/index.html](docs/index.html) locally in a modern browser. Select a run, jump to a waypoint event or compare the fault and return times. The six views also cover review staffing, open risks, model changes, mechanical design and procurement. The interface is in Chinese.
 
 Run the verifier from the repository root with Python 3.11 or 3.12. It uses the standard library and the packaged records.
 
@@ -16,7 +43,7 @@ Run the verifier from the repository root with Python 3.11 or 3.12. It uses the 
 python -I -S -B verify.py
 ```
 
-The verifier checks 49 frozen files, replays the recorded decisions and compares regenerated reports and CAD geometry with the checked-in copies. A mismatch exits with a nonzero status. The historical simulations used PX4 v1.17.0, Gazebo `gz_x500` and the `default` world. At each inspection point the vision step ran on a designated test photograph.
+The verifier runs 110 automated tests, checks 49 frozen files, replays the recorded decisions and compares regenerated reports and CAD geometry with the checked-in copies. A mismatch exits with a nonzero status. The historical simulations used PX4 v1.17.0, Gazebo `gz_x500` and the `default` world. At each inspection point the vision step ran on a designated test photograph.
 
 | Question | Finding | Inspect |
 |---|---|---|
