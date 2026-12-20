@@ -1,0 +1,2 @@
+# Optional separate USB capture environment. Capture needs no detector.
+opencv-python==4.13.0.92

@@ -1,0 +1,118 @@
+[
+  {
+    "run_id": "run_20261005T152310Z_smoke",
+    "scenario": "smoke",
+    "status": "FAIL",
+    "sample_count": 763,
+    "event_count": 1097,
+    "duration_s": 154.35326600000002,
+    "passed_count": 14,
+    "check_count": 20,
+    "failed": [
+      "takeoff_observed_from_ground",
+      "hover_observed",
+      "landed_after_airborne_flight",
+      "final_disarmed_on_ground",
+      "final_state_has_fresh_telemetry",
+      "no_recorded_fatal_failure"
+    ]
+  },
+  {
+    "run_id": "run_20261005T153132Z_smoke",
+    "scenario": "smoke",
+    "status": "FAIL",
+    "sample_count": 183,
+    "event_count": 281,
+    "duration_s": 36.895213999999996,
+    "passed_count": 19,
+    "check_count": 20,
+    "failed": [
+      "telemetry_monotonic_and_sample_gaps"
+    ]
+  },
+  {
+    "run_id": "run_20261005T153414Z_smoke",
+    "scenario": "smoke",
+    "status": "PASS",
+    "sample_count": 179,
+    "event_count": 275,
+    "duration_s": 36.062461,
+    "passed_count": 20,
+    "check_count": 20,
+    "failed": []
+  },
+  {
+    "run_id": "run_20261005T153533Z_inspection",
+    "scenario": "inspection",
+    "status": "FAIL",
+    "sample_count": 248,
+    "event_count": 380,
+    "duration_s": 50.089965,
+    "passed_count": 17,
+    "check_count": 24,
+    "failed": [
+      "waypoint_WP2_reached_and_held",
+      "waypoint_WP3_reached_and_held",
+      "RTL_MAVSDK_command_and_PX4_mode_observed",
+      "return_near_home_observed",
+      "landed_after_airborne_flight",
+      "final_disarmed_on_ground",
+      "no_recorded_fatal_failure"
+    ]
+  },
+  {
+    "run_id": "run_20261005T153752Z_inspection",
+    "scenario": "inspection",
+    "status": "PASS",
+    "sample_count": 524,
+    "event_count": 794,
+    "duration_s": 106.04987600000001,
+    "passed_count": 24,
+    "check_count": 24,
+    "failed": []
+  },
+  {
+    "run_id": "run_20261005T154311Z_inspection",
+    "scenario": "inspection",
+    "status": "PASS",
+    "sample_count": 536,
+    "event_count": 809,
+    "duration_s": 108.811471,
+    "passed_count": 24,
+    "check_count": 24,
+    "failed": []
+  },
+  {
+    "run_id": "run_20261005T154933Z_inspection",
+    "scenario": "inspection",
+    "status": "PASS",
+    "sample_count": 516,
+    "event_count": 781,
+    "duration_s": 104.414664,
+    "passed_count": 24,
+    "check_count": 24,
+    "failed": []
+  },
+  {
+    "run_id": "run_20261005T155120Z_ai_failure",
+    "scenario": "ai_failure",
+    "status": "PASS",
+    "sample_count": 392,
+    "event_count": 590,
+    "duration_s": 79.11122300000001,
+    "passed_count": 28,
+    "check_count": 28,
+    "failed": []
+  },
+  {
+    "run_id": "run_20261005T155241Z_low_energy",
+    "scenario": "low_energy",
+    "status": "PASS",
+    "sample_count": 386,
+    "event_count": 579,
+    "duration_s": 77.89797,
+    "passed_count": 28,
+    "check_count": 28,
+    "failed": []
+  }
+]

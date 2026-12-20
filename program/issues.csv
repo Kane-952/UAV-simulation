@@ -1,0 +1,12 @@
+id,priority,status,role,opened,closed,problem,disposition,evidence
+I01,P1,Monitor,Integration,2026-10-05,,Smoke 1 stopped receiving fresh battery data,Restart restored telemetry. Capture timing diagnostics if it recurs.,evidence/attempts.json
+I02,P1,Closed,Software,2026-10-05,2026-10-05,Smoke 2 failed clock ordering,Use monotonic elapsed time for order and keep a separate UTC drift check. Smoke 3 passed 20/20.,evidence/attempts.json
+I03,P0,Closed,Software,2026-10-05,2026-10-05,WP1 batch parsed as a single record,Read the nested result and verify identity. Three repeat inspections passed 24/24 each.,docs/incident.md
+I04,P1,Closed,Program,2026-10-13,2026-10-13,Flight world mislabeled and policy receipts missing,Separate default from the display scene and include the 42-case record.,evidence/milestones.json
+I05,P0,Closed,Integration,2026-12-19,2026-12-19,Exported policy files failed two historical checks per fault flight,Restore byte-matched policy and configuration plus missing event fields. Both runs passed 28/28.,reports/missions.csv
+I06,P1,Closed,QA,2026-12-19,2026-12-19,Old test package counted two deleted interpreter caches,Run original scenario expectations independently of the private directory inventory.,reports/scenarios.csv
+I07,P1,Open,Sourcing,2026-12-19,,4.5 Ah option has conflicting XT60 and XT90 references,Hold substitution until receiving a revision-specific drawing and installed mass.,sourcing/rfq.csv
+I08,P2,Open,Vision,2026-10-08,,One historical candidate awaits a human decision,Retain pending status. Request a second review before reporting a final decision.,evidence/vision/review.json
+I09,P1,Closed,Software,2026-12-19,2026-12-19,Two file imports shared one 15.6 ms Windows clock tick,Use the high resolution performance counter and validate before committing the manifest.,tests/test_bench.py
+I10,P1,Open,Mechanical,2026-12-19,,The 1 mm clamp adjustment covers the change in thickness but the total slot clearance is 1.6 mm,Confirm the starting projection and net travel against the full gap and tolerance stack before any rail build.,hardware/README.md
+I11,P1,Open,Vision,2026-12-20,,WP3 delivered an empty result for one labeled car,Keep zero-candidate frames in manual review. Compare missed objects on independent data before a change.,docs/change.md

@@ -1,0 +1,25 @@
+id,parent,part,qty,unit,each_g,line_g,basis,role,unresolved
+frame,aircraft,460 mm X-frame with landing gear and battery mount,1,set,230,230,Allowance,Mechanical,Select structure and verify mounting stack
+motor,aircraft,T-MOTOR MN2212 V2.0 KV780,4,each,65,260,Specification,Propulsion,Confirm KV780 variant and cable inclusion
+propeller,aircraft,T-MOTOR 9545B,4,each,8,32,Allowance,Propulsion,Confirm two of each rotation and actual mass
+esc,aircraft,XRotor 20A Version B,4,each,15,60,Specification,Electrical,Resolve 30901004 vs 30901005 and wire inclusion
+flight_controller,aircraft,Flight controller,1,each,45,45,Allowance,Avionics,Select board and check ports and mounting
+gnss,aircraft,GNSS receiver with raised mount,1,set,28,28,Allowance,Avionics,Confirm antenna and mounting mass
+receiver,aircraft,Pilot radio receiver,1,each,18,18,Allowance,Avionics,Select independent pilot link
+payload_guard,aircraft,UBEC3A 86010010 with protective branch,1,set,20,20,Mixed,Electrical,Confirm protection design and installation mass
+battery,aircraft,Gens ace GEA504S60E5GT,1,each,418,418,Specification,Sourcing,Confirm domestic lead time and EC5 installed mass
+payload,aircraft,Removable RGB pod,1,assembly,162.155895948,162.155895948,Roll-up,Mechanical,Reconcile child parts before design freeze
+wiring,aircraft,Distribution and external wiring,1,set,65,65,Allowance,Electrical,Exclude motor leads and internal pod harness
+reserve,aircraft,Airframe unallocated reserve,1,budget,90,90,Reserve,Systems,Reconcile against final assembly
+camera_module_3,payload,Camera Module 3 standard RGB,1,each,4,4,Specification,Imaging,Confirm standard RGB variant and bare weight
+pi_zero_2_w,payload,Raspberry Pi Zero 2 W,1,each,12,12,Specification,Imaging,Confirm board version and available quantity
+microSD,payload,Recording card,1,each,1,1,Allowance,Imaging,Select capacity and write speed
+CSI_FFC,payload,Camera ribbon cable,1,each,2,2,Allowance,Imaging,Confirm connector and length
+mounting_plate,payload,6061-T6 plate with twin windows,1,each,20.775319687,20.775319687,Calculation,Mechanical,Verify drawing tolerance and finish
+carrier_bracket,payload,Carrier bracket,1,set,24,24,Allowance,Mechanical,Confirm rail alignment and stiffness
+housing_key,payload,Housing and orientation key,1,set,30,30,Allowance,Mechanical,Check key interference and insertion
+captive_M3,payload,Captive M3 lock,1,set,6,6,Allowance,Mechanical,Confirm thread and retention
+tether,payload,Secondary tether,1,set,4,4,Allowance,Mechanical,Confirm anchor clearance
+connectors_strain_relief,payload,Pod harness and strain relief,1,set,8,8,Allowance,Electrical,Confirm retention and cable bend space
+fixings_isolation,payload,Fasteners and isolators,1,set,10,10,Allowance,Mechanical,Confirm stack height and mass
+pod_unallocated_reserve,payload,Pod unallocated reserve,1,budget,40.380576261,40.380576261,Reserve,Systems,Keep inside the pod subtotal

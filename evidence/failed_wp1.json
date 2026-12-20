@@ -1,0 +1,35 @@
+{
+  "run_id": "run_20261005T153533Z_inspection",
+  "events": [
+    {
+      "elapsed_s": 25.680257,
+      "event": "WAYPOINT_REACHED",
+      "detail": "WP1"
+    },
+    {
+      "elapsed_s": 30.31421,
+      "event": "HOLD_COMPLETED",
+      "detail": "WP1"
+    },
+    {
+      "elapsed_s": 30.31596,
+      "event": "INSPECTION_TRIGGER",
+      "detail": "WP1"
+    },
+    {
+      "elapsed_s": 32.694797,
+      "event": "RUN_FAILED",
+      "detail": "KeyError('sample_id')"
+    },
+    {
+      "elapsed_s": 45.610928,
+      "event": "LAND_OBSERVED",
+      "detail": null
+    },
+    {
+      "elapsed_s": 48.231197,
+      "event": "DISARM_OBSERVED",
+      "detail": null
+    }
+  ]
+}

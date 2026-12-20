@@ -1,0 +1,10 @@
+id,task,role,days,after,deliverable,exit
+W01,Freeze change scope,Program,1,,CR-01 review baseline,Confirm sample separation and acceptance rule
+W02,Verify proposed holdout images,Data,2,W01,Source and content ledger,Confirm permissions and exclude near duplicates
+W03,Freeze paired test fixtures,Software,2,W01,Versioned test inputs,Exercise valid empty and mismatched batches
+W04,Confirm independent reviewer,Program,1,W01,Reviewer and test window,Record availability and conflicts
+W05,Check labels and sample provenance,QA,2,W02 W04,Locked holdout manifest,Second reader resolves inconsistent labels
+W06,Recheck the batch contract,QA,1,W03 W04,Contract test report,All negative controls reject invalid batches
+W07,Compare model settings,Vision,1,W05 W06,Paired prediction table,Same images and model at both thresholds
+W08,Verify mission handoff,Integration,1,W07,Waypoint and exception traces,Trace each receipt to one sample and run
+W09,Decide on CR-01,Program,1,W08,Recorded decision and rollback target,Keep 0.25 unless all acceptance conditions pass

@@ -1,0 +1,43 @@
+case_id,group,scenario,steps,outcome
+S01,Policy,Complete healthy initial observation,1,PASS
+S02,Policy,15% warning boundary is inclusive,1,PASS
+S03,Policy,SOC immediately above warning boundary,1,PASS
+S04,Policy,8% return boundary with all return guards valid,1,PASS
+S05,Policy,"Critical boundary, partial recovery, forbidden in-air reset and ground confirmation",4,PASS
+S06,Policy,Critical battery without local position requires pilot fallback,1,PASS
+S07,Policy,Exactly return energy plus reserve permits guarded RTH,1,PASS
+S08,Policy,Insufficient return energy forbids RTH; zero remaining energy cannot claim landing,2,PASS
+S09,Policy,Pilot-link loss starts a remembered grace hold,1,PASS
+S10,Policy,Repeated loss does not restart grace; RTH at 2 seconds,3,PASS
+S11,Policy,Observed link recovery alone cannot restart mission,2,PASS
+S12,Policy,Link recovery with explicit acknowledgement permits normal state,2,PASS
+S13,Policy,Global position failure with healthy pilot/basic control,1,PASS
+S14,Policy,GNSS health differs from current fused position validity,1,PASS
+S15,Policy,No global position or pilot; local/height permits temporary hold,1,PASS
+S16,Policy,Position-loss hold expires at 3 seconds then local land request,2,PASS
+S17,Policy,No global/local position or pilot cannot claim safe autonomous landing,1,PASS
+S18,Policy,Camera failure stops intelligent data task without flight manoeuvre,1,PASS
+S19,Policy,AI process failure does not control basic flight,1,PASS
+S20,Policy,Perception recovery without acknowledgement stays interrupted,2,PASS
+S21,Policy,Perception recovery requires healthy observations plus acknowledgement,3,PASS
+S22,Policy,Unlatched ground payload prevents launch,1,PASS
+S23,Policy,"Airborne payload fault latches, forbids in-air reset, then ground acknowledgement",3,PASS
+S24,Policy,Mission timeout terminates task with a separate guarded exit request,1,PASS
+S25,Policy,Failed FC with apparently good positions cannot claim control,1,PASS
+S26,Policy,Link loss action takes precedence over AI failure but preserves both faults,2,PASS
+S27,Policy,Return-level battery with missing global position or height cannot unconditionally return,2,PASS
+S28,Policy,Critical battery plus unavailable basic control forbids autonomous landing,1,PASS
+S29,Policy,"Reject NaN startup, backwards time, unknown command, missing field, zero estimates, bool and NaN energies",10,PASS
+S30,Policy,Explicit pilot takeover is remembered and recovery acknowledgement is necessary,4,PASS
+AD01,Adapter,Healthy base mission,1,PASS
+AD02,Adapter,SOC warning threshold remains warning,1,PASS
+AD03,Adapter,Low battery at return level requests return,1,PASS
+AD04,Adapter,Communication loss waits full two-second grace,3,PASS
+AD05,Adapter,Synthetic mission failure maps abort and guarded exit,1,PASS
+AD06,Adapter,AI failure stops only intelligent inspection,1,PASS
+AD07,Adapter,Missing home forbids return request,1,PASS
+AD08,Adapter,Insufficient return energy permits only guarded landing,1,PASS
+AD09,Adapter,FC failure cannot imply autonomous flight action,1,PASS
+AD10,Adapter,Observed recovery cannot replay locked return request,2,PASS
+AD11,Adapter,Critical battery plus FC failure requires ground reset,2,PASS
+AD12,Adapter,Rejected backward time cannot replay the old flight request,2,PASS

@@ -1,0 +1,69 @@
+{
+  "status": "PARTIAL SOURCE REFERENCES; NOT COMPLETE PROCUREMENT COST",
+  "prices": [
+    {
+      "item": "Gens ace GEA504S60E5GT",
+      "quantity_basis": "one battery pack",
+      "price": 54.99,
+      "currency": "EUR",
+      "scope": "EXACT SKU PAGE DISPLAY",
+      "procurement_price_verified": false,
+      "source": "https://gensace.de/products/gens-ace-g-tech-5000mah-14-8v-4s1p-60c-lipo-battery-pack-with-ec5-plug-bashing-series",
+      "note": "Conflicting stock messages; domestic fulfilment, tax and shipping not verified.",
+      "source_access_date": "2026-10-04",
+      "source_type": "OFFICIAL PRODUCT PAGE"
+    },
+    {
+      "item": "Pi Zero 2 W",
+      "quantity_basis": "advertised computer reference",
+      "price": 15,
+      "currency": "USD",
+      "scope": "OFFICIAL ADVERTISED REFERENCE",
+      "procurement_price_verified": false,
+      "source": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/",
+      "note": "Not an exact domestic vendor procurement quotation.",
+      "source_access_date": "2026-10-04",
+      "source_type": "OFFICIAL PRODUCT PAGE"
+    },
+    {
+      "item": "Camera Module 3",
+      "quantity_basis": "product family starting price",
+      "price": 25,
+      "currency": "USD",
+      "scope": "FAMILY STARTING PRICE; SELECTED VARIANT TBD",
+      "procurement_price_verified": false,
+      "source": "https://www.raspberrypi.com/products/camera-module-3/",
+      "note": "From price; selected standard RGB variant quotation remains TBD.",
+      "source_access_date": "2026-10-04",
+      "source_type": "OFFICIAL PRODUCT PAGE"
+    },
+    {
+      "item": "T-MOTOR MN2212 V2",
+      "quantity_basis": "family page display; variant/pack TBD",
+      "price": 46.9,
+      "currency": "USD",
+      "scope": "FAMILY DISPLAY; EXACT KV780 QUOTATION TBD",
+      "procurement_price_verified": false,
+      "source": "https://store.tmotor.com/product/mn2212-v2-motor-navigator-type.html",
+      "note": "Confirm exact variant/pack. Do not derive specifications from conflicting MN4112 promotional text.",
+      "source_access_date": "2026-10-04",
+      "source_type": "OFFICIAL PRODUCT PAGE"
+    }
+  ],
+  "unquoted": [
+    "frame/landing gear/mounts",
+    "propellers",
+    "ESC",
+    "FC/GNSS/receiver",
+    "UBEC and protection hardware",
+    "microSD/CSI/wires",
+    "pod fabrication/fasteners",
+    "charger/test instruments/computer",
+    "tax/shipping/maintenance"
+  ],
+  "unquoted_price": "TBD",
+  "system_total": null,
+  "system_total_status": "TBD",
+  "currency_conversion_executed": false,
+  "purchase_executed": false
+}

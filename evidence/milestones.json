@@ -1,0 +1,83 @@
+[
+  {
+    "date": "2026-10-03",
+    "milestone": "Design baseline",
+    "archive": "phase1_completion_check.json",
+    "sha256": "19440e98a8e8304424052c3b4ae7a80ee438c836d4cf6a86205b585e3beda3be",
+    "summary": {
+      "document_date": "2026-10-03",
+      "all_passed": true
+    }
+  },
+  {
+    "date": "2026-10-04",
+    "milestone": "Engineering checks",
+    "archive": "phase2_completion_check.json",
+    "sha256": "be62c4c5fa72d60e0ecbd206e03c4d591a7e6776564a59c759b2c50eaa3bdd46",
+    "summary": {
+      "cases_total": 18,
+      "cases_passed": 18
+    }
+  },
+  {
+    "date": "2026-10-04",
+    "milestone": "Perception and safety",
+    "archive": "phase3_verification.json",
+    "sha256": "11d7d2a0720027083f31f6bfe76ba02312eca2789355c9231a6ae281c14e6a67",
+    "summary": {
+      "verified_at_utc": "2026-10-04T12:57:03.024249+00:00",
+      "check_count": 25,
+      "passed_count": 25
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "milestone": "Integrated software demo",
+    "archive": "phase4_verification.json",
+    "sha256": "6ec16e3b131d5e27b0571f6c61670fed35606ae7c5122a0b1c74dfcf6ebd7725",
+    "summary": {
+      "completed_at_utc": "2026-10-05T05:54:52.152781+00:00",
+      "all_passed": true,
+      "check_count": 41
+    }
+  },
+  {
+    "date": "2026-10-05",
+    "milestone": "PX4 SITL (UTC)",
+    "archive": "phase5_completion_check.json",
+    "sha256": "7fbbcfa4549a751eb1f43425cb09b2fbb66dcbef07a07481e3216916a7c90130",
+    "summary": {
+      "created_utc": "2026-10-05T16:19:46.656665+00:00",
+      "MUST_passed": 12,
+      "MUST_count": 12
+    }
+  },
+  {
+    "date": "2026-10-08",
+    "milestone": "Candidate review",
+    "archive": "summary.json",
+    "sha256": "5f9e40baf3902a4aae40a5978fb625e22470c9c14659cbfc81b49a2826a59d21",
+    "summary": {}
+  },
+  {
+    "date": "2026-10-09",
+    "milestone": "Presentation files",
+    "archive": "artifact_manifest.json",
+    "sha256": "c0e1fc43a6b0812c856ee0f7eaf8e6770247fcefb7baf886b68d0977547c7ec9",
+    "summary": {
+      "created_utc": "2026-10-09T06:02:51.410965+00:00"
+    }
+  },
+  {
+    "date": "2026-10-13",
+    "milestone": "Package correction",
+    "archive": "published_qa.json",
+    "sha256": "5ed5f4a28b66d63c39531a0d127dcde3afa5aa8a76fdf286358449e6a88ec348",
+    "summary": {
+      "status": "PASS",
+      "original_run_data_unchanged": true,
+      "source_test_results_unchanged": true,
+      "video_unchanged": true
+    }
+  }
+]

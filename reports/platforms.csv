@@ -1,0 +1,6 @@
+route,option,listed_lines,total_lines,currency,listed_subtotal,missing_lines,checked_on,domestic_status
+A,S500 V2 + RunCam,8,15,USD,930.72,7,2026-12-19,REQUEST TERMS
+R,S500 V2 + D435,9,18,USD,1125.32,9,2026-12-19,REQUEST TERMS
+B,P450 supplier package,0,9,,,9,2026-12-19,REQUEST TERMS
+C,Matrice 4E + AL1,2,5,CNY,33575.00,3,2026-12-19,REQUEST TERMS
+D,Mini 5 Pro imaging,1,4,CNY,4788.00,3,2026-12-19,REQUEST TERMS

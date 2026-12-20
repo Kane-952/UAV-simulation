@@ -1,0 +1,14 @@
+id,item,qty,unit,route,selection,verify
+B01,Insulating carrier R1,1,plate,Pi,176 x 64 x 3 mm insulating stock or printed equivalent,Check flatness and all pilots with paper first
+B02,Pi Zero 2 W,1,board,Pi,65 x 30 mm form factor,Check CSI latch clearance and SD access
+B03,Camera Module 3,1,board,Pi,Standard RGB,Check focus and cable access off power
+B04,Camera ribbon,1,cable,Pi,Standard to Mini 15 to 22 pin with slack,Check length by dry routing and avoid a tight fold
+B05,Storage,1,card,Pi,microSD with camera-enabled Raspberry Pi OS,Check space for three images and OS
+B06,Power supply,1,unit,Pi,Official micro USB power supply for Zero 2 W,Check plug reach at PWR IN
+B07,Insulated support hardware,4,sets,Pi,M2.5 standoff and mating fasteners for Pi,Select length against actual board and carrier
+B08,Insulated support hardware,4,sets,Pi,M2 small head with standoff and mating fasteners for camera,Clear lens PCB parts and rear ribbon latch
+B09,Base feet,4,sets,Pi,M3 standoff and matching fasteners or stick-on insulating pads,Keep all lower heads above desk
+B10,Camera with adjustable stand,1,unit,USB,Existing USB or built-in camera,Check camera index and permissions
+B11,Ground computer,1,unit,Both,Python 3.12 and CPU runtime,Check model ID and manifest on receipt
+B12,Three contrasting scenes,1,set,Both,Two vehicle scenes and a no-car scene,Keep each station identifiable
+B13,Second computer for witness copy,1,unit,USB,Receives full capture directory,Compare fingerprints and verify decode

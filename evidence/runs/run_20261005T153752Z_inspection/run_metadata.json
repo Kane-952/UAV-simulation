@@ -1,0 +1,8 @@
+{
+  "run_id": "run_20261005T153752Z_inspection",
+  "mission_source": "PX4_SITL",
+  "transport": "MAVSDK",
+  "coordinate_frame": "HOME_RELATIVE_NED",
+  "scenario": "inspection",
+  "gazebo_model": "gz_x500"
+}

@@ -1,0 +1,15 @@
+id,priority,role,risk,trigger,impact,mitigation,review,linked
+R01,P0,Software,Mismatched vision result,Any run or sample ID mismatch,Wrong waypoint evidence,Reject the batch before recording completion,Every interface change,I03
+R02,P0,Integration,An acknowledged return is mistaken for a completed one,Missing airborne RTL sample or final disarm,Invalid acceptance decision,Compare events with independent telemetry checks,Every new replay,I01
+R03,P1,QA,Archived source bytes change on export,Manifest or safety fingerprint mismatch,Fault replays cannot be audited,Keep byte rules and verify a fresh archive,Every release,I05
+R04,P1,Sourcing,Domestic lead time uncertain,Missing valid delivered quote,Main battery supply cannot be scheduled,Obtain landed cost and ship commitment before procurement,Before any sourcing decision,A04
+R05,P1,Mechanical,Installed pack exceeds the mass envelope,Pack plus unbudgeted hardware above 439.844 g,Mass requirement missed,Reweigh the allocation and rerun the full BOM before substitution,Any battery or harness revision,I07
+R06,P1,Propulsion,Power and energy assumptions move together,60% usable energy with 20% extra cruise power,Endurance falls to 9.44 min,Keep combined stress case open and require measured inputs before hardware release,Before any endurance claim,A05
+R07,P1,Vision,Threshold change overfits the pilot subset,No independent held-out comparison,Missed detections or needless manual review,Keep threshold at 0.25 and compare on a disjoint locked set,CR-01 decision,A02
+R08,P1,Program,Two checks need the same reviewer,W05 and W06 are both ready,Model review date moves,Level the QA queue or confirm a second reviewer before parallel review,At W04,A01
+R09,P2,QA,Human review mixed with annotation scoring,Pending candidate counted as confirmed,Incorrect performance report,Keep review dispositions separate from ground truth metrics,Before reporting closure,I08
+R10,P1,Embedded,Camera unavailable or transfer incomplete,Missing frame or manifest mismatch,Invalid inspection report,Stop the session and retry in a new directory,Each camera session,A12
+R11,P1,Mechanical,Clamp could run out of travel,Initial projection and available stroke do not cover the worst-case gap,Plate can move in the rail,Require datum and fit evidence before approving the rail design,At the first fit review,I10
+R12,P0,Integration,Mount does not fit the offered revision,Missing retention or installation evidence,Build waits for a machined adapter,Require same-revision assembly or switch to an integrated platform,Before G0,A15
+R13,P0,Program,Aircraft cannot complete activation or identification,No documented producer or system support,Flight validation blocked,Confirm the complete system path before placing an order,Before G0 and G3,A16
+R14,P1,Embedded,Onboard computer loses camera data under load,Missing frames or unstable power,Inspection must be repeated,Require representative RGB sample and power test before integration,At G2,A17

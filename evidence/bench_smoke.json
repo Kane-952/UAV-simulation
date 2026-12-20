@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-19",
+  "source": "files",
+  "detector_sha256": "04f0e55c26f58d17145b36045780fe1250d5bd2187543e11568e5141d05b3262",
+  "confidence": 0.25,
+  "input_sha256": [
+    "801fcb40f503713648b3762e40e57a407bb0cb3ced33cf9715ba6fdcba20452c",
+    "047fe7c5eda9db19d5e7763a88bd4a2c1ae623264193011a77518d0656938109",
+    "ef108c37f010f2864eaa4b1935533d88dd5d183cd7f2677a0728d3b3fee62c46"
+  ],
+  "candidate_counts": [
+    1,
+    2,
+    0
+  ],
+  "matching_missions": 3
+}

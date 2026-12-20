@@ -1,0 +1,17 @@
+id,area,role,baseline,criterion,evidence,status,result,record_date
+Q01,Mass budget,Mechanical,Design 2026-10-04,Reconcile the pod and keep mass within 200 g for the pod and 1450 g for the aircraft,reports/bom.csv,PASS,162.16 g pod and 1428.16 g aircraft,2026-10-04
+Q02,Propulsion,Propulsion,Design 2026-10-04,Selected pack meets at least 10 min and 2.0 thrust ratio at sizing mass,reports/batteries.csv,PASS,13.22 min and 2.153 at sizing mass,2026-10-04
+Q03,Vision baseline,Vision,YOLOv5n v7.0,Reproduce archived matching counts and 101-point AP at IoU 0.50 from 411 predictions,reports/thresholds.csv,PASS,12 TP / 7 FP / 6 FN and AP50 71.40%,2026-10-04
+Q04,Policy and requests,Software,Runtime 2026-10-05,Match 30 rule and 12 adapter oracles across 75 steps,reports/scenarios.csv,PASS,30 policy cases + 12 adapter cases / 75 steps,2026-10-04
+Q05,Result contract,Software,inspection-result/1.0,Reproduce the original WP1 error and validate all nine successful receipts including empty detections,tests/test_inspection.py,PASS,WP1 exception reproduced and nine receipts joined,2026-12-19
+Q06,Normal inspection,Integration,PX4 v1.17.0,Three repeat runs each pass all 24 checks with three inspection completions,reports/missions.csv,PASS,3 runs at 24/24,2026-10-05
+Q07,Fault return,Integration,PX4 v1.17.0,Both injected scenarios pass all 28 checks with return and disarm observed,reports/missions.csv,PASS,2 runs at 28/28,2026-10-05
+Q08,Independent computation,QA,Replay 2026-12-19,Rebuild eleven holds and five ground states from raw rows within 3 m of Home,reports/crosscheck.csv,PASS,11 holds and max final offset 1.368 m,2026-12-19
+Q09,Package integrity,QA,Replay 2026-12-19,Match frozen input fingerprints and regenerate reports without drift,evidence/manifest.json,PASS,49 frozen inputs and deterministic reports,2026-12-19
+Q10,Human review,QA,Replay 2026-12-19,Independent human reviewer records a verdict and exception list,docs/review.md,PENDING,Human review record pending,
+Q11,Supply readiness,Sourcing,RFQ template,Obtain valid domestic quote and confirm installed mass and exact connector,sourcing/rfq.csv,HOLD,No domestic quotation on file,
+Q12,Threshold change,Vision,CR-01,Holdout evidence and integration review satisfy the change criteria,docs/change.md,PENDING,Separate holdout and decision pending,
+Q13,Hardware verification,Mechanical,Future build,Verify measured installed mass and endurance on the physical system,docs/design.md,DEFERRED,Physical work deferred,
+Q14,Bench transfer,Software,rgb-bench/1,Reject incomplete transfers and invalid camera states and preserve three station identities,tests/test_bench.py,PASS,File handoff and mocked device paths exercised,2026-12-19
+Q15,Camera trial,Integration,rgb-bench/1,Save three distinct camera images and verify copied files on a second device,docs/hardware.md,DEFERRED,Physical camera acquisition pending,
+Q16,Carrier geometry,Mechanical,B01-R1,Verify 12 holes and a closed oriented 176 x 64 x 3 mm mesh against the two PCB patterns,hardware/B01-R1-fit.pdf,PASS,B01-R1 mesh and 12-hole pattern verified,2026-12-19

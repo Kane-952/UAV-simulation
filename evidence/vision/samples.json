@@ -1,0 +1,739 @@
+{
+  "dataset": "Open Images V7 validation project car subset",
+  "selection": "Lexicographically first 12 eligible car-positive and 8 car-verified-negative images, before any inference; not random/population representative",
+  "target_class": "car",
+  "open_images_car_and_descendant_labels": [
+    "/m/01lcw4",
+    "/m/0h2r6",
+    "/m/0k4j"
+  ],
+  "annotation_mapping": "Car descendants mapped to COCO car; near-identical boxes IoU>=0.98 deduplicated; entire images with target group/depiction/inside/unknown excluded",
+  "source_urls": {
+    "metadata.csv": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+    "boxes.csv": "https://storage.googleapis.com/openimages/v5/validation-annotations-bbox.csv",
+    "human_labels.csv": "https://storage.googleapis.com/openimages/v5/validation-annotations-human-imagelabels-boxable.csv",
+    "hierarchy.json": "https://storage.googleapis.com/openimages/2018_04/bbox_labels_600_hierarchy.json",
+    "classes.csv": "https://storage.googleapis.com/openimages/v7/oidv7-class-descriptions-boxable.csv",
+    "yolov5_v7_LICENSE.txt": "https://raw.githubusercontent.com/ultralytics/yolov5/v7.0/LICENSE"
+  },
+  "sample_count": 20,
+  "gt_box_count": 18,
+  "samples": [
+    {
+      "sample_id": "001083f05db4352b",
+      "image_path": "ai/data/images/001083f05db4352b.jpg",
+      "width": 1024,
+      "height": 640,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/001083f05db4352b.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.1640625,
+            0.3375,
+            0.7671875,
+            0.8225
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            168.0,
+            216.0,
+            785.6,
+            526.4
+          ]
+        }
+      ],
+      "sha256": "801fcb40f503713648b3762e40e57a407bb0cb3ced33cf9715ba6fdcba20452c"
+    },
+    {
+      "sample_id": "001a794d1865ee47",
+      "image_path": "ai/data/images/001a794d1865ee47.jpg",
+      "width": 1024,
+      "height": 614,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/001a794d1865ee47.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.2937063,
+            0.023310022,
+            0.93426573,
+            0.8904429
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            300.7552512,
+            14.312353508,
+            956.68810752,
+            546.7319406
+          ]
+        }
+      ],
+      "sha256": "ef108c37f010f2864eaa4b1935533d88dd5d183cd7f2677a0728d3b3fee62c46"
+    },
+    {
+      "sample_id": "001a809ad40a2f84",
+      "image_path": "ai/data/images/001a809ad40a2f84.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/001a809ad40a2f84.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.0859375,
+            0.16701461,
+            0.878125,
+            0.8789144
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            88.0,
+            128.26722048,
+            899.2,
+            675.0062591999999
+          ]
+        }
+      ],
+      "sha256": "047fe7c5eda9db19d5e7763a88bd4a2c1ae623264193011a77518d0656938109"
+    },
+    {
+      "sample_id": "0022e32008e479cb",
+      "image_path": "ai/data/images/0022e32008e479cb.jpg",
+      "width": 1024,
+      "height": 685,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/0022e32008e479cb.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "1",
+          "bbox": [
+            0.0,
+            0.0,
+            1024.0,
+            685.0
+          ]
+        }
+      ],
+      "sha256": "9871ac94d964da641f9446bf02e81dbd5056f7a6844e5afa76c1b67885a5dfd8"
+    },
+    {
+      "sample_id": "00230c216711fceb",
+      "image_path": "ai/data/images/00230c216711fceb.jpg",
+      "width": 1024,
+      "height": 680,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00230c216711fceb.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.06921944,
+            0.41906872,
+            0.9484536,
+            0.9467849
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            70.88070656,
+            284.9667296,
+            971.2164864,
+            643.8137320000001
+          ]
+        }
+      ],
+      "sha256": "9f3d70d0cb7052c3a25eb6b37df19ebcee4226c9a66cfee3a6bd479db3580bbb"
+    },
+    {
+      "sample_id": "003132be85a0beae",
+      "image_path": "ai/data/images/003132be85a0beae.jpg",
+      "width": 1024,
+      "height": 685,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/003132be85a0beae.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.047267355,
+            0.29139072,
+            0.89512557,
+            0.8476821
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            48.40177152,
+            199.6026432,
+            916.60858368,
+            580.6622385
+          ]
+        }
+      ],
+      "sha256": "01ff26250bea5417c8cdcd85e61d862730634ad3c619f2c3530272ededdbbc38"
+    },
+    {
+      "sample_id": "003a5aaf6d17c917",
+      "image_path": "ai/data/images/003a5aaf6d17c917.jpg",
+      "width": 1024,
+      "height": 683,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/003a5aaf6d17c917.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.04719764,
+            0.06637168,
+            0.96460176,
+            0.95132744
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            48.33038336,
+            45.33185744,
+            987.75220224,
+            649.75664152
+          ]
+        }
+      ],
+      "sha256": "177a4c5ef80c91a1a35d96fa518b89532763684107e54f64fd1242eb255f9c0e"
+    },
+    {
+      "sample_id": "005b598d8fecb139",
+      "image_path": "ai/data/images/005b598d8fecb139.jpg",
+      "width": 1024,
+      "height": 763,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/005b598d8fecb139.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.012480499,
+            0.014644352,
+            0.99219966,
+            1.0
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            12.780030976,
+            11.173640576,
+            1016.01245184,
+            763.0
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.4851794,
+            0.09623431,
+            0.6380655,
+            0.21338913
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            496.8237056,
+            73.42677853,
+            653.379072,
+            162.81590619000002
+          ]
+        }
+      ],
+      "sha256": "18317e16da8163495f32d9fad68bfc660dcd91cf65aeb8c4baf636e3b5334fe3"
+    },
+    {
+      "sample_id": "005ea49186b013d8",
+      "image_path": "ai/data/images/005ea49186b013d8.jpg",
+      "width": 1024,
+      "height": 683,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/005ea49186b013d8.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.07964602,
+            0.16371681,
+            0.88495576,
+            0.8982301
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            81.55752448,
+            111.81858122999999,
+            906.19469824,
+            613.4911583
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.7345133,
+            0.059734512,
+            1.0,
+            0.4181416
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "1",
+          "is_truncated": "1",
+          "bbox": [
+            752.1416192,
+            40.798671696,
+            1024.0,
+            285.5907128
+          ]
+        }
+      ],
+      "sha256": "90baaf0ed0048227de60d160bd296bc2827582e221ecc92ddbe3ed6f8d5f3666"
+    },
+    {
+      "sample_id": "00723dac8201a83e",
+      "image_path": "ai/data/images/00723dac8201a83e.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00723dac8201a83e.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.0,
+            0.3375,
+            0.165625,
+            0.62291664
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "1",
+          "bbox": [
+            0.0,
+            259.20000000000005,
+            169.6,
+            478.39997952
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.084375,
+            0.3125,
+            0.303125,
+            0.5229167
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "1",
+          "is_truncated": "0",
+          "bbox": [
+            86.4,
+            240.0,
+            310.4,
+            401.6000256
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.171875,
+            0.2625,
+            0.7375,
+            0.57916665
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "1",
+          "is_truncated": "0",
+          "bbox": [
+            176.0,
+            201.60000000000002,
+            755.2,
+            444.79998720000003
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.7078125,
+            0.1875,
+            1.0,
+            0.55625
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "1",
+          "bbox": [
+            724.8,
+            144.0,
+            1024.0,
+            427.20000000000005
+          ]
+        }
+      ],
+      "sha256": "14a9cd49ca9b947b55190c0f7da94f14c04a3153707ce86207ec1fbce41ee4f0"
+    },
+    {
+      "sample_id": "0082b95745cb8ed5",
+      "image_path": "ai/data/images/0082b95745cb8ed5.jpg",
+      "width": 1024,
+      "height": 683,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/0082b95745cb8ed5.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.0,
+            0.0,
+            0.48230088,
+            0.9181416
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "1",
+          "bbox": [
+            0.0,
+            0.0,
+            493.87610112,
+            627.0907128
+          ]
+        }
+      ],
+      "sha256": "b3fce764f5681d5271feebb84515efc03ba3028d574c4398684e50dd2be73933"
+    },
+    {
+      "sample_id": "008637722500f239",
+      "image_path": "ai/data/images/008637722500f239.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/008637722500f239.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "POSITIVE_BOXES",
+      "ground_truth": [
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.05946792,
+            0.25,
+            0.80438185,
+            0.79583335
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "0",
+          "bbox": [
+            60.89515008,
+            192.0,
+            823.6870144,
+            611.2000128
+          ]
+        },
+        {
+          "class_name": "car",
+          "bbox_normalized": [
+            0.69483566,
+            0.16666667,
+            1.0,
+            0.52708334
+          ],
+          "source_label": "/m/0k4j",
+          "annotation_source": "xclick",
+          "is_occluded": "0",
+          "is_truncated": "1",
+          "bbox": [
+            711.51171584,
+            128.00000255999998,
+            1024.0,
+            404.80000512000004
+          ]
+        }
+      ],
+      "sha256": "d9da6515cfff2e25aea94ba9a52954fff1ec5e7269533b2a94ee2e9f7837d638"
+    },
+    {
+      "sample_id": "0013ea2087020901",
+      "image_path": "ai/data/images/0013ea2087020901.jpg",
+      "width": 732,
+      "height": 1024,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/0013ea2087020901.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "f842afd71205dd007f4bfb2b63f43e0002feae80e514eb9fffbf406739b04cc1"
+    },
+    {
+      "sample_id": "001a995c1e25d892",
+      "image_path": "ai/data/images/001a995c1e25d892.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/001a995c1e25d892.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "7650f085d42642e235f48bb24e6bb283042a26c264e38bb57c6159ae2d898a50"
+    },
+    {
+      "sample_id": "007384da2ed0464f",
+      "image_path": "ai/data/images/007384da2ed0464f.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/007384da2ed0464f.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "88da10742f6b9502005564e17d7e674ad69ad6b94d27f64a7d9fd818ece50955"
+    },
+    {
+      "sample_id": "00b0cb1fcb463c04",
+      "image_path": "ai/data/images/00b0cb1fcb463c04.jpg",
+      "width": 1024,
+      "height": 683,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00b0cb1fcb463c04.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "6c03267ca4dc7f14936b874f1f79e7767478c1aafaaab9cef55193b954f69df0"
+    },
+    {
+      "sample_id": "00bcc6e639a97904",
+      "image_path": "ai/data/images/00bcc6e639a97904.jpg",
+      "width": 1024,
+      "height": 683,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00bcc6e639a97904.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "9270633618c98bc639c1dbaf6acc7288c6bb97e20a808e23f654e7952510cd42"
+    },
+    {
+      "sample_id": "00c5be8db0e25f5e",
+      "image_path": "ai/data/images/00c5be8db0e25f5e.jpg",
+      "width": 1024,
+      "height": 684,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00c5be8db0e25f5e.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "c1456454932f2077c760878e65b1af8ee99df9800021edb2ed9c31367b37da31"
+    },
+    {
+      "sample_id": "00dc0530e6779ca6",
+      "image_path": "ai/data/images/00dc0530e6779ca6.jpg",
+      "width": 683,
+      "height": 1024,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/00dc0530e6779ca6.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "5b701c6c8d56bc2294dd4e6032acfe9d885e9dc3665652e9db4b87f1d7fe2a87"
+    },
+    {
+      "sample_id": "013b99371484d3d5",
+      "image_path": "ai/data/images/013b99371484d3d5.jpg",
+      "width": 1024,
+      "height": 768,
+      "dataset": "Open Images V7; validation box/image metadata inherited from V5/V4",
+      "split": "validation",
+      "origin": "INDEPENDENT PUBLIC DATA; NOT CAMPUS OR SIMULATOR CAPTURE",
+      "source_url": "https://open-images-dataset.s3.amazonaws.com/validation/013b99371484d3d5.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/",
+      "license_status": "RECORDED IN OFFICIAL DATASET METADATA; no independent current rights adjudication",
+      "rotation_degrees": 0,
+      "capture_timestamp": null,
+      "annotation_license": "CC BY 4.0",
+      "annotation_status": "VERIFIED_NEGATIVE",
+      "ground_truth": [],
+      "sha256": "f40ddc34b8f5dfde1122038d6b506d92268a43391cc52cd0a783bb01a79b1b74"
+    }
+  ],
+  "limits": "Small public ground-view subset, not official Open Images benchmark or campus/aerial generalization",
+  "attribution": "Google LLC. Open Images validation annotations, CC BY 4.0. Filtered and converted to original-image pixel coordinates. See SOURCES.md."
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "sample_id": "001083f05db4352b",
+    "detection_id": "001083f05db4352b:d001",
+    "confidence": "0.49040794372558594",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "001a809ad40a2f84",
+    "detection_id": "001a809ad40a2f84:d001",
+    "confidence": "0.687164306640625",
+    "detection_review_status": "REJECTED"
+  },
+  {
+    "sample_id": "001a809ad40a2f84",
+    "detection_id": "001a809ad40a2f84:d002",
+    "confidence": "0.42682647705078125",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "00230c216711fceb",
+    "detection_id": "00230c216711fceb:d001",
+    "confidence": "0.4896373748779297",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "003132be85a0beae",
+    "detection_id": "003132be85a0beae:d001",
+    "confidence": "0.707993745803833",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detection_id": "003a5aaf6d17c917:d001",
+    "confidence": "0.6128873825073242",
+    "detection_review_status": "REJECTED"
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detection_id": "003a5aaf6d17c917:d002",
+    "confidence": "0.5050349235534668",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detection_id": "003a5aaf6d17c917:d003",
+    "confidence": "0.3763573169708252",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detection_id": "003a5aaf6d17c917:d004",
+    "confidence": "0.3682091236114502",
+    "detection_review_status": "PENDING"
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detection_id": "003a5aaf6d17c917:d005",
+    "confidence": "0.2602769136428833",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "005b598d8fecb139",
+    "detection_id": "005b598d8fecb139:d001",
+    "confidence": "0.7766432762145996",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "005ea49186b013d8",
+    "detection_id": "005ea49186b013d8:d001",
+    "confidence": "0.8014969825744629",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "005ea49186b013d8",
+    "detection_id": "005ea49186b013d8:d002",
+    "confidence": "0.7366366386413574",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "00723dac8201a83e",
+    "detection_id": "00723dac8201a83e:d001",
+    "confidence": "0.8050155639648438",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "00723dac8201a83e",
+    "detection_id": "00723dac8201a83e:d002",
+    "confidence": "0.7724764347076416",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "008637722500f239",
+    "detection_id": "008637722500f239:d001",
+    "confidence": "0.758638858795166",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "008637722500f239",
+    "detection_id": "008637722500f239:d002",
+    "confidence": "0.7304477691650391",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "008637722500f239",
+    "detection_id": "008637722500f239:d003",
+    "confidence": "0.26650846004486084",
+    "detection_review_status": "CONFIRMED"
+  },
+  {
+    "sample_id": "008637722500f239",
+    "detection_id": "008637722500f239:d004",
+    "confidence": "0.26537609100341797",
+    "detection_review_status": "CONFIRMED"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "schema_version": "phase5-px4-v1",
+  "mission_source": "PX4_SITL",
+  "ai_source": "INDEPENDENT_PUBLIC_SAMPLE",
+  "connection_url": "",
+  "gazebo_model": "gz_x500",
+  "project_aircraft_is_digital_twin": false,
+  "takeoff_altitude_m": 8.0,
+  "waypoint_tolerance_m": 2.0,
+  "altitude_tolerance_m": 1.5,
+  "home_tolerance_m": 3.0,
+  "landed_altitude_max_m": 0.8,
+  "hold_s": 4.0,
+  "smoke_hover_s": 4.0,
+  "telemetry_max_age_s": 3.0,
+  "sample_interval_s": 0.2,
+  "health_timeout_s": 90,
+  "takeoff_timeout_s": 60,
+  "waypoint_timeout_s": 90,
+  "return_timeout_s": 150,
+  "landing_timeout_s": 90,
+  "verification": {"min_samples": 20, "max_sample_gap_s": 3.0, "takeoff_min_altitude_fraction": 0.75, "hover_s": 4.0},
+  "waypoints": [
+    {"id":"WP1","north_m":15.0,"east_m":0.0,"altitude_m":8.0,"hold_s":4.0,"sample_id":"001083f05db4352b"},
+    {"id":"WP2","north_m":15.0,"east_m":15.0,"altitude_m":8.0,"hold_s":4.0,"sample_id":"001a809ad40a2f84"},
+    {"id":"WP3","north_m":0.0,"east_m":15.0,"altitude_m":8.0,"hold_s":4.0,"sample_id":"001a794d1865ee47"}
+  ],
+  "python_executable": ""
+}

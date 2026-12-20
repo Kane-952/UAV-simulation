@@ -1,0 +1,8 @@
+{
+  "run_id": "run_20261005T155241Z_low_energy",
+  "mission_source": "PX4_SITL",
+  "transport": "MAVSDK",
+  "coordinate_frame": "HOME_RELATIVE_NED",
+  "scenario": "low_energy",
+  "gazebo_model": "gz_x500"
+}

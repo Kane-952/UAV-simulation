@@ -1,0 +1,11 @@
+id,producer,consumer,handoff,acceptance,verification
+IF01,Mechanical,Systems,Assembly masses and drawing revision,No child double count and payload at most 200 g,Q01
+IF02,Propulsion,Sourcing,Pack identity and sizing conditions,Supply option meets all design targets before commercial review,Q02
+IF03,Vision,Software,One inspection-result/1.0 envelope,Correct sample and flight plus waypoint identity including zero detections,Q05
+IF04,Software,Integration,Safety state and requested action,Guarded command with no actuator execution in policy tests,Q04
+IF05,Integration,QA,Ordered events and telemetry,Return observed in airborne mode then land and disarm near Home,Q07
+IF06,Data,Vision,Annotated image set and class mapping,Exactly 20 pilot samples with 18 car boxes for the baseline,Q03
+IF07,QA,Program,Independent trace table and review decision,Automated second pass and a separately recorded human verdict,Q10
+IF08,Sourcing,Program,SKU and domestic delivery quote,Terms dated and technically matched before procurement review,Q11
+IF09,Embedded,Vision,Three JPEGs and one rgb-bench/1 manifest,Complete ordered transfer before inference,Q14
+IF10,Mechanical,Embedded,B01-R1 CAD and paper fit gauge,Check board pitches and cable access before mounting,Q16

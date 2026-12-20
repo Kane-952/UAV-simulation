@@ -1,0 +1,1 @@
+session,date,operator_alias,source,board_or_host,receiving_host,camera,os,revision,station,width_px,height_px,copy_verified,decoded,candidates,human_decision,exception,retest_session,verdict,manifest_sha256,image_sha256,model_sha256,recording_sha256,frame_index

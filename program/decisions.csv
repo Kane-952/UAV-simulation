@@ -1,0 +1,10 @@
+id,date,scope,choice,reason,revisit,link
+D01,2026-10-04,Design,Use the 5 Ah pack as the calculation baseline,Other candidates miss either mass or endurance,New SKU or corrected specification,reports/batteries.csv
+D02,2026-10-05,Integration,Bind each batch to flight plus waypoint and sample,First waypoint failed on the batch envelope,Interface version change,I03
+D03,2026-10-13,Reporting,Distinguish default from the campus display world,Five verification flights used default,New flight evidence,I04
+D04,2026-12-19,Replay,Freeze historical policy bytes and verify derived reports separately,Byte changes invalidate the two fault traces,New baseline and migration evidence,I05
+D05,2026-12-19,Vision,Retain 0.25 pending CR-01,0.35 drops three manually confirmed candidates while retaining both rejected boxes,Resolve box disagreements and complete W09,A02
+D06,2026-12-19,Sourcing,Keep procurement on hold,No dated domestic quote and no qualified drop-in substitute,Complete A04 and technical review,A04
+D07,2026-12-19,Hardware,Separate RGB acquisition from inference,Desktop inference keeps the same weights across USB and Pi sources,Run Q15 before claiming camera validation,A12
+D08,2026-12-19,Mechanical,Use a separate desktop carrier for initial camera work,Board patterns differ from the pod and the rail clamp datum is open,Review fit records before any pod integration,I10
+D09,2026-12-19,Build planning,Compare existing aircraft and independently supported mounts,Keep custom machining off the first trial schedule,Reassess using actual delivered quotes and integration records,A15

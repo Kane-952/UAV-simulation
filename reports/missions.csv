@@ -1,0 +1,6 @@
+run_id,scenario,duration_s,samples,events,passed,checks,status
+run_20261005T153752Z_inspection,inspection,106.05,524,794,24,24,PASS
+run_20261005T154311Z_inspection,inspection,108.811,536,809,24,24,PASS
+run_20261005T154933Z_inspection,inspection,104.415,516,781,24,24,PASS
+run_20261005T155120Z_ai_failure,ai_failure,79.111,392,590,28,28,PASS
+run_20261005T155241Z_low_energy,low_energy,77.898,386,579,28,28,PASS

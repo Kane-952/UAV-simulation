@@ -1,0 +1,8 @@
+{
+  "run_id": "run_20261005T155120Z_ai_failure",
+  "mission_source": "PX4_SITL",
+  "transport": "MAVSDK",
+  "coordinate_frame": "HOME_RELATIVE_NED",
+  "scenario": "ai_failure",
+  "gazebo_model": "gz_x500"
+}

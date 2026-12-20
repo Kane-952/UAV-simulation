@@ -1,0 +1,1 @@
+revision,unit_id,date,operator,process,tool_resolution_mm,scale_x_100_mm,scale_y_50_mm,base_length_mm,base_width_mm,thickness_mm,pi_pitch_x_mm,pi_pitch_y_mm,camera_pitch_x_mm,camera_pitch_y_mm,board_seats_without_force,connector_access,desk_clearance,visible_interference,disposition,issue,retest_id

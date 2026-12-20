@@ -1,0 +1,25 @@
+id,part,unit,basis,unresolved,role
+frame,460 mm X-frame with landing gear and battery mount,set,Allowance,Select structure and verify mounting stack,Mechanical
+motor,T-MOTOR MN2212 V2.0 KV780,each,Specification,Confirm KV780 variant and cable inclusion,Propulsion
+propeller,T-MOTOR 9545B,each,Allowance,Confirm two of each rotation and actual mass,Propulsion
+esc,XRotor 20A Version B,each,Specification,Resolve 30901004 vs 30901005 and wire inclusion,Electrical
+flight_controller,Flight controller,each,Allowance,Select board and check ports and mounting,Avionics
+gnss,GNSS receiver with raised mount,set,Allowance,Confirm antenna and mounting mass,Avionics
+receiver,Pilot radio receiver,each,Allowance,Select independent pilot link,Avionics
+payload_guard,UBEC3A 86010010 with protective branch,set,Mixed,Confirm protection design and installation mass,Electrical
+battery,Gens ace GEA504S60E5GT,each,Specification,Confirm domestic lead time and EC5 installed mass,Sourcing
+payload,Removable RGB pod,assembly,Roll-up,Reconcile child parts before design freeze,Mechanical
+wiring,Distribution and external wiring,set,Allowance,Exclude motor leads and internal pod harness,Electrical
+reserve,Airframe unallocated reserve,budget,Reserve,Reconcile against final assembly,Systems
+camera_module_3,Camera Module 3 standard RGB,each,Specification,Confirm standard RGB variant and bare weight,Imaging
+pi_zero_2_w,Raspberry Pi Zero 2 W,each,Specification,Confirm board version and available quantity,Imaging
+microSD,Recording card,each,Allowance,Select capacity and write speed,Imaging
+CSI_FFC,Camera ribbon cable,each,Allowance,Confirm connector and length,Imaging
+mounting_plate,6061-T6 plate with twin windows,each,Calculation,Verify drawing tolerance and finish,Mechanical
+carrier_bracket,Carrier bracket,set,Allowance,Confirm rail alignment and stiffness,Mechanical
+housing_key,Housing and orientation key,set,Allowance,Check key interference and insertion,Mechanical
+captive_M3,Captive M3 lock,set,Allowance,Confirm thread and retention,Mechanical
+tether,Secondary tether,set,Allowance,Confirm anchor clearance,Mechanical
+connectors_strain_relief,Pod harness and strain relief,set,Allowance,Confirm retention and cable bend space,Electrical
+fixings_isolation,Fasteners and isolators,set,Allowance,Confirm stack height and mass,Mechanical
+pod_unallocated_reserve,Pod unallocated reserve,budget,Reserve,Keep inside the pod subtotal,Systems

@@ -1,0 +1,26 @@
+{
+  "mission_source": "PX4_SITL",
+  "transport": "MAVSDK 4 async plugins",
+  "coordinate_frame": "HOME_RELATIVE_NED",
+  "position_local_velocity_battery_health_home_age": "actual SDK subscription callback receipt monotonic age",
+  "armed_in_air_flight_mode_connection_age": "SDK cached-state getter observation monotonic age; NOT fresh MAVLink packet age",
+  "state_subscription_age": "separate change-notification callback receipt age; unchanged state may not emit callbacks",
+  "sample_interval_s": 0.2,
+  "origin": "frozen from first healthy, connected, disarmed, in_air=False local-NED observation",
+  "battery_remaining_percent_units": "MAVSDK 4 observed 0..100; divide by 100; raw value also retained",
+  "telemetry_freshness_sources": {
+    "position_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "local_position_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "position_velocity_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "velocity_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "battery_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "health_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "home_age_s": "SUBSCRIPTION_RECEIPT_AGE",
+    "armed_age_s": "GETTER_READ_AGE_NON_RECEIPT",
+    "in_air_age_s": "GETTER_READ_AGE_NON_RECEIPT",
+    "flight_mode_age_s": "GETTER_READ_AGE_NON_RECEIPT",
+    "connection_age_s": "GETTER_READ_AGE_NON_RECEIPT"
+  },
+  "no_assumed_health": true,
+  "no_interpolation_or_gap_fill": true
+}

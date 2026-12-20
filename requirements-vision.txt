@@ -1,0 +1,5 @@
+# Optional CPU inference, Python 3.12. Standard offline verification needs no packages.
+numpy==1.26.4
+Pillow==12.2.0
+onnxruntime==1.30.0
+flatbuffers==25.12.19

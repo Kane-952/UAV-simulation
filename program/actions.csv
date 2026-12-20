@@ -1,0 +1,19 @@
+id,status,role,when,action,done_when,source
+A01,Waiting,Program,Before W05,Arrange independent human review,Named reviewer supplies a dated verdict and exceptions,docs/review.md
+A02,Waiting,Vision,Before W05,Review 100 proposed IDs and three disputed boxes,Check image content and record independent decisions,docs/change.md
+A03,Done,QA,2026-12-19,Replay five traces using a separate algorithm,All eleven holds and both return modes checked against telemetry,reports/crosscheck.csv
+A04,Waiting,Sourcing,Before purchase,Collect dated domestic battery quotes,Quotation reference and delivered terms pass checks,sourcing/request.md
+A05,Deferred,Mechanical,Hardware phase,Resolve installed mass and power uncertainty,Weighed configuration and measured power trace are reviewed,reports/stress.csv
+A06,Done,Software,2026-12-19,Add negative controls for the inspection interface,Archived error reproduced and malformed batches rejected,tests/test_inspection.py
+A07,Waiting,Vision,Before review close,Request adjudication for the outstanding candidate,Second reader records a decision and reason,evidence/vision/review.json
+A08,Done,Integration,2026-12-19,Reconcile runtime snapshots with replay inputs,Five accepted runs pass the original verifier,reports/missions.csv
+A09,Planned,Software,After W01,Prepare the paired batch comparison,Two threshold outputs share sample IDs and model hash,docs/change.md
+A10,Waiting,Sourcing,Before any substitution,Resolve the 4.5 Ah connector discrepancy,Written SKU revision confirms connector and installed weight,sourcing/request.md
+A11,Done,Data,2026-12-19,Prepare disjoint candidate metadata,100 IDs with no reused pilot ID and 119 boxes,evidence/vision/holdout.json
+A12,Deferred,Integration,Camera bench phase,Verify three camera positions after transfer,Log run ID and pixel decode result on the ground computer,docs/hardware.md
+A13,Waiting,Mechanical,Before rail fit trial,Check the clamp datum and full travel,Document clamp projection plus usable travel and tolerance stack,hardware/README.md
+A14,Done,Mechanical,2026-12-19,Prepare printable carrier and fit gauge,Closed model and twelve mount centres verified,hardware/B01-R1-fit.pdf
+A15,Waiting,Sourcing,Before G0,Collect common-scope platform terms and compare lead times,Obtain dated quotes and exact installation evidence for a supported build,sourcing/aircraft-rfq.md
+A16,Waiting,Integration,Before G0,Confirm producer and operational requirements with the supplier,Record applicable activation and identification and site requirements,docs/aircraft.zh-CN.md
+A17,Deferred,Quality,After G0,Verify delivered configuration and staged inspection,Review G1 to G6 records with discrepancies resolved,program/flight-plan.csv
+A18,Planned,Vision,At W07,Review empty detections against object labels,Document missed objects and extra review volume for paired thresholds on the locked set,docs/change.md

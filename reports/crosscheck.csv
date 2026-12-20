@@ -1,0 +1,6 @@
+run_id,scenario,holds,min_sampled_hold_s,ai_completions,candidates,fault_s,rtl_request_s,first_rtl_sample_s,rtl_event_s,landed_s,disarmed_s,final_distance_m,samples,events
+run_20261005T153752Z_inspection,inspection,3,4.457,3,3,,59.2,60.276,60.412,101.862,104.299,1.182,524,794
+run_20261005T154311Z_inspection,inspection,3,4.455,3,3,,61.254,62.006,61.861,104.173,107.007,1.292,536,809
+run_20261005T154933Z_inspection,inspection,3,4.442,3,3,,58.094,58.499,58.5,100.651,102.672,1.368,516,781
+run_20261005T155120Z_ai_failure,ai_failure,1,4.44,0,0,32.499,32.536,33.221,33.146,75.148,77.372,1.363,392,590
+run_20261005T155241Z_low_energy,low_energy,1,4.444,0,0,31.586,31.631,32.23,32.237,74.269,76.301,1.329,386,579

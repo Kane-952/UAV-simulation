@@ -1,0 +1,22 @@
+{
+  "inputs": 49,
+  "runs": 5,
+  "checks": 128,
+  "policy_cases": 42,
+  "steps": 75,
+  "design": {
+    "selected": "GEA504S60E5GT",
+    "nonbattery_g": 1010.155896,
+    "max_installed_pack_g": 439.844104,
+    "min_capacity_Ah": 3.782013,
+    "original_plate_g": 38.619424,
+    "revised_plate_g": 20.77532,
+    "saved_g": 17.844104,
+    "reduction_pct": 46.205
+  },
+  "review_day": {
+    "one_reviewer": 9,
+    "two_reviewers": 8,
+    "sample_delay": 10
+  }
+}

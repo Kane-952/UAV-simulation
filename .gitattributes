@@ -1,0 +1,14 @@
+* text=auto eol=lf
+# Replay fingerprints refer to the exact captured bytes.
+evidence/** -text
+configs/design_config.yaml -text
+simulation/px4_sitl/mission_config.yaml -text
+simulation/px4_sitl/verify_px4_run.py -text
+safety/state_machine.py -text
+simulation/mission_command_adapter.py -text
+*.png binary
+*.pdf binary
+configs/vision.json -text
+qualification/rule_cases.py -text
+qualification/adapter_cases.py -text
+*.xlsx binary

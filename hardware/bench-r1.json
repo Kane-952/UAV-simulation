@@ -1,0 +1,13 @@
+{
+  "revision": "B01-R1",
+  "units": "mm",
+  "base": [176, 64, 3],
+  "groups": [
+    {"id": "feet", "center": [88,32], "pitch": [164,52], "clearance": 3.4, "fastener": "M3"},
+    {"id": "pi", "center": [45,32], "pitch": [58,23], "clearance": 2.9, "fastener": "M2.5"},
+    {"id": "camera", "center": [143,32], "pitch": [12.5,21], "clearance": 2.4, "fastener": "M2"}
+  ],
+  "pi_outline_from_center": [-32.5,-15,32.5,15],
+  "camera_outline_from_center": [-15.612,-12.5,8.25,12.5],
+  "orientation": "Component side up. Pi CSI edge to the right. Standard camera ribbon edge to the left."
+}

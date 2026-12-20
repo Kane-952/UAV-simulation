@@ -1,0 +1,24 @@
+{
+  "schema": "inspection-config-v1",
+  "model_id": "ultralytics/yolov5 yolov5n v7.0 published ONNX",
+  "weights_path": "local/model/yolov5n-v7.0.onnx",
+  "weights_source_url": "https://github.com/ultralytics/yolov5/releases/download/v7.0/yolov5n.onnx",
+  "weights_license": "GPL-3.0 at v7.0",
+  "input_size": 640,
+  "target_classes": {
+    "2": "car"
+  },
+  "confidence_threshold": 0.25,
+  "evaluation_confidence_floor": 0.001,
+  "nms_iou_threshold": 0.45,
+  "max_detections": 300,
+  "run_id": "phase3-ai-openimages-car-20261004-01",
+  "dataset_manifest_path": "evidence/vision/samples.json",
+  "provider": "CPUExecutionProvider",
+  "scope": "GROUND OFFLINE INFERENCE; no actuator interface",
+  "review_policy": "All real inference PENDING until human reviewer explicitly acts",
+  "preprocessing": "Pillow BILINEAR letterbox to640 centered padding114; RGB /255 NCHW, input cast to actual session float16; output float32 postprocessing",
+  "capture_timestamp_policy": "Public image capture timestamps unknown; inference timestamp separate",
+  "source_date": "2026-10-04",
+  "weights_sha256": "04f0e55c26f58d17145b36045780fe1250d5bd2187543e11568e5141d05b3262"
+}

@@ -1,0 +1,4620 @@
+[
+  {
+    "sample_id": "001083f05db4352b",
+    "detections": [
+      {
+        "detection_id": "001083f05db4352b:d001",
+        "class_name": "car",
+        "confidence": 0.49040794372558594,
+        "bbox": [
+          154.6,
+          222.8,
+          793.4,
+          531.6
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d002",
+        "class_name": "car",
+        "confidence": 0.01915740966796875,
+        "bbox": [
+          307.5,
+          219.7,
+          550.9,
+          290.7
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d003",
+        "class_name": "car",
+        "confidence": 0.0065147727727890015,
+        "bbox": [
+          164.2,
+          164.1,
+          723.8,
+          397.5
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d004",
+        "class_name": "car",
+        "confidence": 0.0044656917452812195,
+        "bbox": [
+          792.7,
+          456.775,
+          879.3,
+          484.025
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d005",
+        "class_name": "car",
+        "confidence": 0.0038303807377815247,
+        "bbox": [
+          438.95,
+          232.125,
+          578.65,
+          279.075
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d006",
+        "class_name": "car",
+        "confidence": 0.002157853916287422,
+        "bbox": [
+          298.95,
+          221.9,
+          424.65,
+          292.5
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d007",
+        "class_name": "car",
+        "confidence": 0.0013124886900186539,
+        "bbox": [
+          0.0,
+          77.2,
+          483.8,
+          494.8
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d008",
+        "class_name": "car",
+        "confidence": 0.0011500357650220394,
+        "bbox": [
+          16.4,
+          293.6,
+          1024.0,
+          640.0
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d009",
+        "class_name": "car",
+        "confidence": 0.0011308207176625729,
+        "bbox": [
+          160.65,
+          231.15,
+          305.35,
+          352.85
+        ]
+      },
+      {
+        "detection_id": "001083f05db4352b:d010",
+        "class_name": "car",
+        "confidence": 0.001012265682220459,
+        "bbox": [
+          489.05,
+          243.2125,
+          573.35,
+          283.1875
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "001a794d1865ee47",
+    "detections": [
+      {
+        "detection_id": "001a794d1865ee47:d001",
+        "class_name": "car",
+        "confidence": 0.20526647567749023,
+        "bbox": [
+          616.1,
+          21.0,
+          871.9,
+          149.4
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d002",
+        "class_name": "car",
+        "confidence": 0.01748836040496826,
+        "bbox": [
+          725.95,
+          23.7,
+          901.25,
+          133.5
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d003",
+        "class_name": "car",
+        "confidence": 0.011645868420600891,
+        "bbox": [
+          0.4,
+          0.0,
+          963.6,
+          590.4
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d004",
+        "class_name": "car",
+        "confidence": 0.006844766438007355,
+        "bbox": [
+          585.7,
+          18.725,
+          884.7,
+          84.475
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d005",
+        "class_name": "car",
+        "confidence": 0.004966527223587036,
+        "bbox": [
+          825.85,
+          29.25,
+          969.35,
+          132.75
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d006",
+        "class_name": "car",
+        "confidence": 0.004773885011672974,
+        "bbox": [
+          872.675,
+          83.525,
+          930.525,
+          137.675
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d007",
+        "class_name": "car",
+        "confidence": 0.003681238740682602,
+        "bbox": [
+          682.2,
+          12.55,
+          996.2,
+          97.05
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d008",
+        "class_name": "car",
+        "confidence": 0.00307389535009861,
+        "bbox": [
+          847.825,
+          58.575,
+          932.975,
+          131.825
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d009",
+        "class_name": "car",
+        "confidence": 0.0018272362649440765,
+        "bbox": [
+          802.45,
+          24.85,
+          912.75,
+          116.35
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d010",
+        "class_name": "car",
+        "confidence": 0.0014696503058075905,
+        "bbox": [
+          775.5,
+          20.0,
+          982.9,
+          73.2
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d011",
+        "class_name": "car",
+        "confidence": 0.001197882927954197,
+        "bbox": [
+          857.45,
+          53.3,
+          1012.95,
+          160.7
+        ]
+      },
+      {
+        "detection_id": "001a794d1865ee47:d012",
+        "class_name": "car",
+        "confidence": 0.0011175591498613358,
+        "bbox": [
+          194.1,
+          39.75,
+          560.7,
+          145.05
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "001a809ad40a2f84",
+    "detections": [
+      {
+        "detection_id": "001a809ad40a2f84:d001",
+        "class_name": "car",
+        "confidence": 0.687164306640625,
+        "bbox": [
+          844.2,
+          244.125,
+          899.8,
+          293.075
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d002",
+        "class_name": "car",
+        "confidence": 0.42682647705078125,
+        "bbox": [
+          43.2,
+          196.8,
+          923.2,
+          688.8
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d003",
+        "class_name": "car",
+        "confidence": 0.023854121565818787,
+        "bbox": [
+          68.4,
+          129.8,
+          898.8,
+          387.4
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d004",
+        "class_name": "car",
+        "confidence": 0.02324710041284561,
+        "bbox": [
+          918.675,
+          250.5875,
+          935.725,
+          282.2125
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d005",
+        "class_name": "car",
+        "confidence": 0.020448923110961914,
+        "bbox": [
+          917.625,
+          238.2375,
+          960.775,
+          288.5625
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d006",
+        "class_name": "car",
+        "confidence": 0.02012304961681366,
+        "bbox": [
+          864.125,
+          243.8125,
+          932.675,
+          281.7875
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d007",
+        "class_name": "car",
+        "confidence": 0.016999170184135437,
+        "bbox": [
+          919.575,
+          226.225,
+          997.225,
+          310.575
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d008",
+        "class_name": "car",
+        "confidence": 0.014889881014823914,
+        "bbox": [
+          603.2,
+          127.2,
+          888.8,
+          616.0
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d009",
+        "class_name": "car",
+        "confidence": 0.01327165961265564,
+        "bbox": [
+          901.5375,
+          246.075,
+          935.2625,
+          283.525
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d010",
+        "class_name": "car",
+        "confidence": 0.007307644933462143,
+        "bbox": [
+          92.8,
+          279.15,
+          183.6,
+          392.85
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d011",
+        "class_name": "car",
+        "confidence": 0.005300581455230713,
+        "bbox": [
+          930.9125,
+          246.075,
+          971.4875,
+          341.925
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d012",
+        "class_name": "car",
+        "confidence": 0.005061496049165726,
+        "bbox": [
+          924.0875,
+          251.725,
+          951.1125,
+          292.675
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d013",
+        "class_name": "car",
+        "confidence": 0.0047995299100875854,
+        "bbox": [
+          831.475,
+          247.275,
+          886.925,
+          311.925
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d014",
+        "class_name": "car",
+        "confidence": 0.004553988575935364,
+        "bbox": [
+          900.0,
+          234.1625,
+          933.6,
+          268.2375
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d015",
+        "class_name": "car",
+        "confidence": 0.0044659897685050964,
+        "bbox": [
+          915.81875,
+          228.525,
+          938.58125,
+          280.275
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d016",
+        "class_name": "car",
+        "confidence": 0.003993397578597069,
+        "bbox": [
+          210.0,
+          137.55,
+          674.0,
+          266.05
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d017",
+        "class_name": "car",
+        "confidence": 0.0024418905377388,
+        "bbox": [
+          934.125,
+          233.325,
+          979.475,
+          291.075
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d018",
+        "class_name": "car",
+        "confidence": 0.002142965793609619,
+        "bbox": [
+          867.25,
+          224.3625,
+          897.55,
+          246.8375
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d019",
+        "class_name": "car",
+        "confidence": 0.0019582659006118774,
+        "bbox": [
+          91.05,
+          291.85,
+          136.55,
+          387.35
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d020",
+        "class_name": "car",
+        "confidence": 0.0019353628158569336,
+        "bbox": [
+          827.275,
+          220.1,
+          902.325,
+          327.5
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d021",
+        "class_name": "car",
+        "confidence": 0.0019216779619455338,
+        "bbox": [
+          866.95,
+          241.9875,
+          904.25,
+          272.8125
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d022",
+        "class_name": "car",
+        "confidence": 0.001817595213651657,
+        "bbox": [
+          88.8,
+          85.3,
+          798.4,
+          282.3
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d023",
+        "class_name": "car",
+        "confidence": 0.001804419793188572,
+        "bbox": [
+          806.675,
+          234.2,
+          884.525,
+          290.2
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d024",
+        "class_name": "car",
+        "confidence": 0.001776318997144699,
+        "bbox": [
+          748.55,
+          201.375,
+          902.65,
+          300.625
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d025",
+        "class_name": "car",
+        "confidence": 0.0013533467426896095,
+        "bbox": [
+          720.95,
+          196.05,
+          909.45,
+          397.55
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d026",
+        "class_name": "car",
+        "confidence": 0.0011681481264531612,
+        "bbox": [
+          829.3125,
+          244.8875,
+          877.8875,
+          273.9125
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d027",
+        "class_name": "car",
+        "confidence": 0.0011193612590432167,
+        "bbox": [
+          850.425,
+          238.425,
+          949.575,
+          324.375
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d028",
+        "class_name": "car",
+        "confidence": 0.0010806075297296047,
+        "bbox": [
+          782.3,
+          242.075,
+          920.1,
+          317.525
+        ]
+      },
+      {
+        "detection_id": "001a809ad40a2f84:d029",
+        "class_name": "car",
+        "confidence": 0.0010341405868530273,
+        "bbox": [
+          47.2,
+          443.8,
+          945.6,
+          754.6
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "0022e32008e479cb",
+    "detections": [
+      {
+        "detection_id": "0022e32008e479cb:d001",
+        "class_name": "car",
+        "confidence": 0.0027469731867313385,
+        "bbox": [
+          11.5,
+          336.45,
+          227.3,
+          461.15
+        ]
+      },
+      {
+        "detection_id": "0022e32008e479cb:d002",
+        "class_name": "car",
+        "confidence": 0.0025146715342998505,
+        "bbox": [
+          16.8,
+          0.0,
+          897.6,
+          646.6
+        ]
+      },
+      {
+        "detection_id": "0022e32008e479cb:d003",
+        "class_name": "car",
+        "confidence": 0.0016404935158789158,
+        "bbox": [
+          118.6,
+          381.075,
+          217.4,
+          453.325
+        ]
+      },
+      {
+        "detection_id": "0022e32008e479cb:d004",
+        "class_name": "car",
+        "confidence": 0.001017086673527956,
+        "bbox": [
+          3.25,
+          110.0,
+          120.15,
+          305.6
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "00230c216711fceb",
+    "detections": [
+      {
+        "detection_id": "00230c216711fceb:d001",
+        "class_name": "car",
+        "confidence": 0.4896373748779297,
+        "bbox": [
+          66.8,
+          278.5,
+          967.6,
+          643.1
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d002",
+        "class_name": "car",
+        "confidence": 0.11194717884063721,
+        "bbox": [
+          831.1,
+          368.0,
+          957.7,
+          448.8
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d003",
+        "class_name": "car",
+        "confidence": 0.010857358574867249,
+        "bbox": [
+          942.275,
+          510.0,
+          972.925,
+          580.4
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d004",
+        "class_name": "car",
+        "confidence": 0.005499891936779022,
+        "bbox": [
+          848.15,
+          354.5,
+          966.25,
+          544.7
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d005",
+        "class_name": "car",
+        "confidence": 0.003760881721973419,
+        "bbox": [
+          52.0,
+          380.5,
+          630.0,
+          638.7
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d006",
+        "class_name": "car",
+        "confidence": 0.00200827419757843,
+        "bbox": [
+          783.1,
+          328.6,
+          973.7,
+          467.4
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d007",
+        "class_name": "car",
+        "confidence": 0.0015008430927991867,
+        "bbox": [
+          943.28125,
+          547.55,
+          968.71875,
+          582.05
+        ]
+      },
+      {
+        "detection_id": "00230c216711fceb:d008",
+        "class_name": "car",
+        "confidence": 0.001110272016376257,
+        "bbox": [
+          800.2,
+          366.3,
+          943.8,
+          413.7
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "003132be85a0beae",
+    "detections": [
+      {
+        "detection_id": "003132be85a0beae:d001",
+        "class_name": "car",
+        "confidence": 0.707993745803833,
+        "bbox": [
+          28.0,
+          190.8,
+          946.4,
+          600.4
+        ]
+      },
+      {
+        "detection_id": "003132be85a0beae:d002",
+        "class_name": "car",
+        "confidence": 0.0030811363831162453,
+        "bbox": [
+          29.0375,
+          83.3625,
+          60.5625,
+          110.6375
+        ]
+      },
+      {
+        "detection_id": "003132be85a0beae:d003",
+        "class_name": "car",
+        "confidence": 0.0015094159170985222,
+        "bbox": [
+          779.45,
+          154.6,
+          951.75,
+          459.8
+        ]
+      },
+      {
+        "detection_id": "003132be85a0beae:d004",
+        "class_name": "car",
+        "confidence": 0.0012606000527739525,
+        "bbox": [
+          49.6,
+          300.2,
+          609.2,
+          574.2
+        ]
+      },
+      {
+        "detection_id": "003132be85a0beae:d005",
+        "class_name": "car",
+        "confidence": 0.0011666081845760345,
+        "bbox": [
+          147.4,
+          188.25,
+          905.4,
+          359.75
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "003a5aaf6d17c917",
+    "detections": [
+      {
+        "detection_id": "003a5aaf6d17c917:d001",
+        "class_name": "car",
+        "confidence": 0.6128873825073242,
+        "bbox": [
+          5.55,
+          1.6,
+          186.45,
+          122.0
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d002",
+        "class_name": "car",
+        "confidence": 0.5050349235534668,
+        "bbox": [
+          16.4,
+          37.2,
+          1024.0,
+          625.2
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d003",
+        "class_name": "car",
+        "confidence": 0.3763573169708252,
+        "bbox": [
+          925.575,
+          157.7,
+          1023.225,
+          358.3
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d004",
+        "class_name": "car",
+        "confidence": 0.3682091236114502,
+        "bbox": [
+          0.0,
+          218.05,
+          84.925,
+          408.35
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d005",
+        "class_name": "car",
+        "confidence": 0.2602769136428833,
+        "bbox": [
+          906.4,
+          133.55,
+          1023.2,
+          204.85
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d006",
+        "class_name": "car",
+        "confidence": 0.10933637619018555,
+        "bbox": [
+          925.35,
+          126.5625,
+          1020.25,
+          175.8375
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d007",
+        "class_name": "car",
+        "confidence": 0.09840136766433716,
+        "bbox": [
+          927.45,
+          156.9,
+          1024.0,
+          249.9
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d008",
+        "class_name": "car",
+        "confidence": 0.057352423667907715,
+        "bbox": [
+          0.0,
+          304.05,
+          55.175,
+          406.35
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d009",
+        "class_name": "car",
+        "confidence": 0.04783272743225098,
+        "bbox": [
+          965.025,
+          123.625,
+          1017.375,
+          163.975
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d010",
+        "class_name": "car",
+        "confidence": 0.041070640087127686,
+        "bbox": [
+          820.4,
+          144.1,
+          1024.0,
+          358.3
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d011",
+        "class_name": "car",
+        "confidence": 0.038157641887664795,
+        "bbox": [
+          987.7375,
+          129.3625,
+          1024.0,
+          159.4375
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d012",
+        "class_name": "car",
+        "confidence": 0.0361936092376709,
+        "bbox": [
+          958.775,
+          232.85,
+          1023.625,
+          362.35
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d013",
+        "class_name": "car",
+        "confidence": 0.026457548141479492,
+        "bbox": [
+          0.15,
+          22.9,
+          27.675,
+          176.7
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d014",
+        "class_name": "car",
+        "confidence": 0.021088048815727234,
+        "bbox": [
+          68.8,
+          27.6,
+          1001.6,
+          314.8
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d015",
+        "class_name": "car",
+        "confidence": 0.017539560794830322,
+        "bbox": [
+          880.95,
+          119.575,
+          987.85,
+          187.625
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d016",
+        "class_name": "car",
+        "confidence": 0.016286306083202362,
+        "bbox": [
+          0.0,
+          7.1,
+          190.8,
+          277.7
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d017",
+        "class_name": "car",
+        "confidence": 0.01556396484375,
+        "bbox": [
+          1001.91875,
+          142.6375,
+          1023.68125,
+          163.3625
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d018",
+        "class_name": "car",
+        "confidence": 0.013900130987167358,
+        "bbox": [
+          889.5,
+          151.4,
+          998.5,
+          233.8
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d019",
+        "class_name": "car",
+        "confidence": 0.013441406190395355,
+        "bbox": [
+          0.0,
+          127.2,
+          213.6,
+          428.0
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d020",
+        "class_name": "car",
+        "confidence": 0.011630740016698837,
+        "bbox": [
+          0.45,
+          13.05,
+          29.4,
+          92.15
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d021",
+        "class_name": "car",
+        "confidence": 0.009316761046648026,
+        "bbox": [
+          965.625,
+          144.525,
+          1023.175,
+          200.675
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d022",
+        "class_name": "car",
+        "confidence": 0.009251844137907028,
+        "bbox": [
+          1004.8875,
+          257.825,
+          1023.9125,
+          357.375
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d023",
+        "class_name": "car",
+        "confidence": 0.008784681558609009,
+        "bbox": [
+          1000.1375,
+          128.375,
+          1023.8625,
+          148.425
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d024",
+        "class_name": "car",
+        "confidence": 0.006909333169460297,
+        "bbox": [
+          893.425,
+          140.275,
+          964.175,
+          193.325
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d025",
+        "class_name": "car",
+        "confidence": 0.006455183029174805,
+        "bbox": [
+          221.15,
+          13.35,
+          307.25,
+          135.05
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d026",
+        "class_name": "car",
+        "confidence": 0.005695495754480362,
+        "bbox": [
+          0.0,
+          0.0,
+          355.8,
+          221.8
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d027",
+        "class_name": "car",
+        "confidence": 0.004140108823776245,
+        "bbox": [
+          0.0,
+          2.95,
+          48.175,
+          150.25
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d028",
+        "class_name": "car",
+        "confidence": 0.003611035645008087,
+        "bbox": [
+          177.2,
+          62.0,
+          706.8,
+          481.2
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d029",
+        "class_name": "car",
+        "confidence": 0.0034504439681768417,
+        "bbox": [
+          635.7,
+          1.3,
+          872.3,
+          89.9
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d030",
+        "class_name": "car",
+        "confidence": 0.003434976562857628,
+        "bbox": [
+          972.75,
+          163.575,
+          1024.0,
+          222.025
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d031",
+        "class_name": "car",
+        "confidence": 0.00338783860206604,
+        "bbox": [
+          932.5,
+          142.725,
+          979.5,
+          187.675
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d032",
+        "class_name": "car",
+        "confidence": 0.0031217336654663086,
+        "bbox": [
+          848.05,
+          159.25,
+          971.15,
+          281.55
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d033",
+        "class_name": "car",
+        "confidence": 0.003118017688393593,
+        "bbox": [
+          956.6375,
+          163.425,
+          1001.7625,
+          202.975
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d034",
+        "class_name": "car",
+        "confidence": 0.002948353998363018,
+        "bbox": [
+          73.7,
+          2.5,
+          393.5,
+          137.9
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d035",
+        "class_name": "car",
+        "confidence": 0.0025793183594942093,
+        "bbox": [
+          917.4375,
+          164.525,
+          964.1625,
+          220.675
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d036",
+        "class_name": "car",
+        "confidence": 0.0024147629737854004,
+        "bbox": [
+          931.55,
+          134.3875,
+          978.85,
+          165.6125
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d037",
+        "class_name": "car",
+        "confidence": 0.0023628398776054382,
+        "bbox": [
+          769.1,
+          130.65,
+          966.9,
+          296.95
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d038",
+        "class_name": "car",
+        "confidence": 0.002238425426185131,
+        "bbox": [
+          955.0875,
+          135.3375,
+          1001.7125,
+          174.6625
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d039",
+        "class_name": "car",
+        "confidence": 0.0021671876311302185,
+        "bbox": [
+          977.925,
+          254.55,
+          1022.075,
+          319.85
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d040",
+        "class_name": "car",
+        "confidence": 0.0021446216851472855,
+        "bbox": [
+          0.09375,
+          50.8,
+          19.26875,
+          104.0
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d041",
+        "class_name": "car",
+        "confidence": 0.001907743513584137,
+        "bbox": [
+          1003.23125,
+          147.9625,
+          1023.96875,
+          178.8375
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d042",
+        "class_name": "car",
+        "confidence": 0.0017939954996109009,
+        "bbox": [
+          0.675,
+          305.575,
+          27.725,
+          391.225
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d043",
+        "class_name": "car",
+        "confidence": 0.0017741508781909943,
+        "bbox": [
+          856.55,
+          109.65,
+          1024.0,
+          275.55
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d044",
+        "class_name": "car",
+        "confidence": 0.001746377907693386,
+        "bbox": [
+          982.1625,
+          148.4625,
+          1024.0,
+          184.3375
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d045",
+        "class_name": "car",
+        "confidence": 0.0017049126327037811,
+        "bbox": [
+          993.3125,
+          92.025,
+          1021.0875,
+          147.575
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d046",
+        "class_name": "car",
+        "confidence": 0.001641601324081421,
+        "bbox": [
+          509.0,
+          93.4,
+          970.2,
+          625.0
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d047",
+        "class_name": "car",
+        "confidence": 0.0015153847634792328,
+        "bbox": [
+          0.7875,
+          221.0375,
+          36.5625,
+          253.7625
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d048",
+        "class_name": "car",
+        "confidence": 0.0014994400553405285,
+        "bbox": [
+          222.0,
+          40.925,
+          468.0,
+          137.875
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d049",
+        "class_name": "car",
+        "confidence": 0.0014482513070106506,
+        "bbox": [
+          0.0,
+          266.95,
+          111.8,
+          468.25
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d050",
+        "class_name": "car",
+        "confidence": 0.0014214357361197472,
+        "bbox": [
+          980.8375,
+          213.95,
+          1024.0,
+          306.85
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d051",
+        "class_name": "car",
+        "confidence": 0.001386122778058052,
+        "bbox": [
+          1008.825,
+          293.225,
+          1024.0,
+          346.775
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d052",
+        "class_name": "car",
+        "confidence": 0.0013587474822998047,
+        "bbox": [
+          10.8,
+          86.8,
+          314.4,
+          348.4
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d053",
+        "class_name": "car",
+        "confidence": 0.0013334201648831367,
+        "bbox": [
+          410.3,
+          67.8,
+          635.3,
+          183.0
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d054",
+        "class_name": "car",
+        "confidence": 0.0013309293426573277,
+        "bbox": [
+          2.75,
+          0.75,
+          89.5,
+          106.05
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d055",
+        "class_name": "car",
+        "confidence": 0.001257486641407013,
+        "bbox": [
+          976.525,
+          183.675,
+          1024.0,
+          256.325
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d056",
+        "class_name": "car",
+        "confidence": 0.0012095062993466854,
+        "bbox": [
+          531.725,
+          26.9125,
+          592.275,
+          61.0875
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d057",
+        "class_name": "car",
+        "confidence": 0.001129642128944397,
+        "bbox": [
+          999.6625,
+          234.4,
+          1024.0,
+          311.2
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d058",
+        "class_name": "car",
+        "confidence": 0.00107477605342865,
+        "bbox": [
+          959.825,
+          175.35,
+          1016.175,
+          239.45
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d059",
+        "class_name": "car",
+        "confidence": 0.001050928607583046,
+        "bbox": [
+          0.275,
+          115.8,
+          80.025,
+          346.2
+        ]
+      },
+      {
+        "detection_id": "003a5aaf6d17c917:d060",
+        "class_name": "car",
+        "confidence": 0.0010293535888195038,
+        "bbox": [
+          460.5,
+          4.475,
+          613.9,
+          67.525
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "005b598d8fecb139",
+    "detections": [
+      {
+        "detection_id": "005b598d8fecb139:d001",
+        "class_name": "car",
+        "confidence": 0.7766432762145996,
+        "bbox": [
+          569.075,
+          76.0,
+          653.325,
+          159.6
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d002",
+        "class_name": "car",
+        "confidence": 0.05281037092208862,
+        "bbox": [
+          632.125,
+          104.55,
+          653.475,
+          125.05
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d003",
+        "class_name": "car",
+        "confidence": 0.010373711585998535,
+        "bbox": [
+          30.0,
+          18.6,
+          688.8,
+          443.4
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d004",
+        "class_name": "car",
+        "confidence": 0.008593261241912842,
+        "bbox": [
+          620.125,
+          87.85,
+          651.875,
+          129.75
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d005",
+        "class_name": "car",
+        "confidence": 0.005693867802619934,
+        "bbox": [
+          491.1,
+          69.1,
+          571.3,
+          154.9
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d006",
+        "class_name": "car",
+        "confidence": 0.0030774790793657303,
+        "bbox": [
+          379.775,
+          294.075,
+          466.625,
+          396.325
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d007",
+        "class_name": "car",
+        "confidence": 0.0023062527179718018,
+        "bbox": [
+          639.9125,
+          107.73125,
+          658.4875,
+          127.06875
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d008",
+        "class_name": "car",
+        "confidence": 0.0018706582486629486,
+        "bbox": [
+          635.35,
+          98.4625,
+          654.25,
+          141.5375
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d009",
+        "class_name": "car",
+        "confidence": 0.0018493253737688065,
+        "bbox": [
+          568.7,
+          74.5375,
+          648.1,
+          103.0625
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d010",
+        "class_name": "car",
+        "confidence": 0.0014047808945178986,
+        "bbox": [
+          404.075,
+          280.275,
+          486.325,
+          349.325
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d011",
+        "class_name": "car",
+        "confidence": 0.0013311132788658142,
+        "bbox": [
+          642.65,
+          192.7,
+          699.75,
+          216.5
+        ]
+      },
+      {
+        "detection_id": "005b598d8fecb139:d012",
+        "class_name": "car",
+        "confidence": 0.001014468725770712,
+        "bbox": [
+          433.15,
+          283.1625,
+          519.65,
+          330.4375
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "005ea49186b013d8",
+    "detections": [
+      {
+        "detection_id": "005ea49186b013d8:d001",
+        "class_name": "car",
+        "confidence": 0.8014969825744629,
+        "bbox": [
+          76.8,
+          101.6,
+          919.2,
+          609.6
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d002",
+        "class_name": "car",
+        "confidence": 0.7366366386413574,
+        "bbox": [
+          775.3,
+          43.5,
+          1023.1,
+          282.1
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d003",
+        "class_name": "car",
+        "confidence": 0.0783098042011261,
+        "bbox": [
+          779.9,
+          48.65,
+          1021.7,
+          146.95
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d004",
+        "class_name": "car",
+        "confidence": 0.04210460186004639,
+        "bbox": [
+          747.125,
+          75.4125,
+          806.475,
+          118.1875
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d005",
+        "class_name": "car",
+        "confidence": 0.0315738320350647,
+        "bbox": [
+          741.7,
+          26.75,
+          828.7,
+          83.65
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d006",
+        "class_name": "car",
+        "confidence": 0.02255573868751526,
+        "bbox": [
+          774.75,
+          36.3,
+          918.05,
+          106.1
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d007",
+        "class_name": "car",
+        "confidence": 0.022008419036865234,
+        "bbox": [
+          927.1,
+          43.9,
+          1024.0,
+          277.7
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d008",
+        "class_name": "car",
+        "confidence": 0.016652792692184448,
+        "bbox": [
+          877.65,
+          26.95,
+          1023.15,
+          104.25
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d009",
+        "class_name": "car",
+        "confidence": 0.011691376566886902,
+        "bbox": [
+          1009.74375,
+          89.675,
+          1023.85625,
+          113.525
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d010",
+        "class_name": "car",
+        "confidence": 0.009907372295856476,
+        "bbox": [
+          557.8,
+          108.4,
+          930.2,
+          390.0
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d011",
+        "class_name": "car",
+        "confidence": 0.008561257272958755,
+        "bbox": [
+          867.75,
+          111.0,
+          1010.65,
+          283.8
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d012",
+        "class_name": "car",
+        "confidence": 0.008025407791137695,
+        "bbox": [
+          969.175,
+          135.1,
+          1024.0,
+          266.1
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d013",
+        "class_name": "car",
+        "confidence": 0.007366359233856201,
+        "bbox": [
+          787.875,
+          20.5,
+          866.525,
+          52.7
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d014",
+        "class_name": "car",
+        "confidence": 0.006469471380114555,
+        "bbox": [
+          58.4,
+          3.4,
+          910.4,
+          310.6
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d015",
+        "class_name": "car",
+        "confidence": 0.004956945776939392,
+        "bbox": [
+          784.15,
+          123.6,
+          926.25,
+          373.2
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d016",
+        "class_name": "car",
+        "confidence": 0.004856586456298828,
+        "bbox": [
+          951.95,
+          46.1,
+          1022.45,
+          125.9
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d017",
+        "class_name": "car",
+        "confidence": 0.004605790600180626,
+        "bbox": [
+          796.7,
+          29.0125,
+          1012.9,
+          70.5875
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d018",
+        "class_name": "car",
+        "confidence": 0.004593517631292343,
+        "bbox": [
+          999.7125,
+          65.175,
+          1024.0,
+          124.425
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d019",
+        "class_name": "car",
+        "confidence": 0.003986433148384094,
+        "bbox": [
+          895.3,
+          2.3375,
+          1021.5,
+          47.4625
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d020",
+        "class_name": "car",
+        "confidence": 0.0037047769874334335,
+        "bbox": [
+          994.0125,
+          37.85,
+          1024.0,
+          222.15
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d021",
+        "class_name": "car",
+        "confidence": 0.00357016921043396,
+        "bbox": [
+          862.7,
+          16.025,
+          1017.3,
+          59.975
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d022",
+        "class_name": "car",
+        "confidence": 0.00344008207321167,
+        "bbox": [
+          724.1,
+          12.45,
+          870.3,
+          118.75
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d023",
+        "class_name": "car",
+        "confidence": 0.0031333118677139282,
+        "bbox": [
+          998.9125,
+          30.85,
+          1024.0,
+          107.55
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d024",
+        "class_name": "car",
+        "confidence": 0.003051482141017914,
+        "bbox": [
+          689.1,
+          24.6,
+          918.9,
+          189.0
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d025",
+        "class_name": "car",
+        "confidence": 0.003027990460395813,
+        "bbox": [
+          768.2,
+          2.275,
+          887.8,
+          38.725
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d026",
+        "class_name": "car",
+        "confidence": 0.0030117183923721313,
+        "bbox": [
+          847.4,
+          42.23125,
+          963.8,
+          63.76875
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d027",
+        "class_name": "car",
+        "confidence": 0.002749532461166382,
+        "bbox": [
+          997.575,
+          91.2875,
+          1023.225,
+          119.1125
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d028",
+        "class_name": "car",
+        "confidence": 0.0027300752699375153,
+        "bbox": [
+          883.75,
+          32.975,
+          1002.65,
+          56.225
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d029",
+        "class_name": "car",
+        "confidence": 0.002554088830947876,
+        "bbox": [
+          986.5125,
+          173.525,
+          1023.0875,
+          241.275
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d030",
+        "class_name": "car",
+        "confidence": 0.002486482262611389,
+        "bbox": [
+          831.1125,
+          11.5,
+          876.0875,
+          34.1
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d031",
+        "class_name": "car",
+        "confidence": 0.0024161674082279205,
+        "bbox": [
+          759.75,
+          46.775,
+          813.05,
+          115.225
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d032",
+        "class_name": "car",
+        "confidence": 0.0019493736326694489,
+        "bbox": [
+          933.975,
+          29.09375,
+          1021.225,
+          49.30625
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d033",
+        "class_name": "car",
+        "confidence": 0.0018287310376763344,
+        "bbox": [
+          989.275,
+          44.525,
+          1023.525,
+          135.875
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d034",
+        "class_name": "car",
+        "confidence": 0.0017914865165948868,
+        "bbox": [
+          313.4,
+          104.0,
+          860.2,
+          427.2
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d035",
+        "class_name": "car",
+        "confidence": 0.0017631100490689278,
+        "bbox": [
+          411.0,
+          118.45,
+          787.4,
+          285.95
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d036",
+        "class_name": "car",
+        "confidence": 0.001753539778292179,
+        "bbox": [
+          766.575,
+          56.0,
+          855.825,
+          119.6
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d037",
+        "class_name": "car",
+        "confidence": 0.0016723372973501682,
+        "bbox": [
+          330.6,
+          32.3,
+          866.2,
+          136.5
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d038",
+        "class_name": "car",
+        "confidence": 0.0016584349796175957,
+        "bbox": [
+          1006.13125,
+          44.275,
+          1024.0,
+          91.325
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d039",
+        "class_name": "car",
+        "confidence": 0.0016478281468153,
+        "bbox": [
+          742.4,
+          72.6,
+          875.2,
+          149.0
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d040",
+        "class_name": "car",
+        "confidence": 0.0015470143407583237,
+        "bbox": [
+          577.5,
+          46.525,
+          827.3,
+          118.275
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d041",
+        "class_name": "car",
+        "confidence": 0.0013487152755260468,
+        "bbox": [
+          159.8,
+          107.05,
+          891.4,
+          251.75
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d042",
+        "class_name": "car",
+        "confidence": 0.0011718738824129105,
+        "bbox": [
+          999.925,
+          165.125,
+          1024.0,
+          226.075
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d043",
+        "class_name": "car",
+        "confidence": 0.0011567212641239166,
+        "bbox": [
+          905.35,
+          41.01875,
+          974.65,
+          57.78125
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d044",
+        "class_name": "car",
+        "confidence": 0.0010607549920678139,
+        "bbox": [
+          1004.63125,
+          82.25,
+          1024.0,
+          148.15
+        ]
+      },
+      {
+        "detection_id": "005ea49186b013d8:d045",
+        "class_name": "car",
+        "confidence": 0.00100722536444664,
+        "bbox": [
+          786.35,
+          113.1,
+          970.45,
+          229.3
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "00723dac8201a83e",
+    "detections": [
+      {
+        "detection_id": "00723dac8201a83e:d001",
+        "class_name": "car",
+        "confidence": 0.8050155639648438,
+        "bbox": [
+          0.3,
+          261.1,
+          169.4,
+          494.9
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d002",
+        "class_name": "car",
+        "confidence": 0.7724764347076416,
+        "bbox": [
+          719.0,
+          192.8,
+          1024.0,
+          430.4
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d003",
+        "class_name": "car",
+        "confidence": 0.07006755471229553,
+        "bbox": [
+          83.3,
+          260.65,
+          235.9,
+          415.35
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d004",
+        "class_name": "car",
+        "confidence": 0.04124833643436432,
+        "bbox": [
+          81.925,
+          290.95,
+          176.875,
+          377.85
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d005",
+        "class_name": "car",
+        "confidence": 0.017192065715789795,
+        "bbox": [
+          328.525,
+          229.45,
+          388.275,
+          270.55
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d006",
+        "class_name": "car",
+        "confidence": 0.01444186270236969,
+        "bbox": [
+          1.5,
+          262.575,
+          110.7,
+          333.425
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d007",
+        "class_name": "car",
+        "confidence": 0.01332482323050499,
+        "bbox": [
+          79.725,
+          291.5,
+          146.475,
+          344.5
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d008",
+        "class_name": "car",
+        "confidence": 0.012873582541942596,
+        "bbox": [
+          27.3,
+          265.75,
+          152.1,
+          371.05
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d009",
+        "class_name": "car",
+        "confidence": 0.009593509137630463,
+        "bbox": [
+          117.375,
+          238.975,
+          183.625,
+          295.425
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d010",
+        "class_name": "car",
+        "confidence": 0.008326113224029541,
+        "bbox": [
+          171.1625,
+          371.3125,
+          211.0375,
+          410.2875
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d011",
+        "class_name": "car",
+        "confidence": 0.00638289749622345,
+        "bbox": [
+          173.575,
+          335.3,
+          222.025,
+          411.9
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d012",
+        "class_name": "car",
+        "confidence": 0.0062040891498327255,
+        "bbox": [
+          185.275,
+          306.35,
+          245.125,
+          409.65
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d013",
+        "class_name": "car",
+        "confidence": 0.0059100426733493805,
+        "bbox": [
+          91.6,
+          240.05,
+          191.0,
+          363.95
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d014",
+        "class_name": "car",
+        "confidence": 0.004670560359954834,
+        "bbox": [
+          210.2,
+          193.5,
+          1024.0,
+          449.7
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d015",
+        "class_name": "car",
+        "confidence": 0.0042684003710746765,
+        "bbox": [
+          371.45,
+          219.825,
+          524.55,
+          276.575
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d016",
+        "class_name": "car",
+        "confidence": 0.0035999026149511337,
+        "bbox": [
+          341.95,
+          217.45,
+          445.65,
+          272.55
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d017",
+        "class_name": "car",
+        "confidence": 0.0030602291226387024,
+        "bbox": [
+          80.35,
+          279.1,
+          185.45,
+          486.5
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d018",
+        "class_name": "car",
+        "confidence": 0.002063428983092308,
+        "bbox": [
+          166.38125,
+          371.6,
+          187.61875,
+          412.4
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d019",
+        "class_name": "car",
+        "confidence": 0.0020111845806241035,
+        "bbox": [
+          945.375,
+          196.6,
+          1024.0,
+          425.0
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d020",
+        "class_name": "car",
+        "confidence": 0.001953253522515297,
+        "bbox": [
+          67.45,
+          234.775,
+          190.15,
+          303.225
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d021",
+        "class_name": "car",
+        "confidence": 0.0019044894725084305,
+        "bbox": [
+          91.475,
+          251.475,
+          160.525,
+          297.725
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d022",
+        "class_name": "car",
+        "confidence": 0.0018127122893929482,
+        "bbox": [
+          0.6125,
+          505.375,
+          44.1875,
+          573.825
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d023",
+        "class_name": "car",
+        "confidence": 0.0017332378774881363,
+        "bbox": [
+          663.15,
+          244.31875,
+          698.45,
+          265.68125
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d024",
+        "class_name": "car",
+        "confidence": 0.0015640771016478539,
+        "bbox": [
+          781.4,
+          193.7,
+          1007.4,
+          317.1
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d025",
+        "class_name": "car",
+        "confidence": 0.0015395879745483398,
+        "bbox": [
+          658.2,
+          227.3625,
+          698.6,
+          269.4375
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d026",
+        "class_name": "car",
+        "confidence": 0.0014925561845302582,
+        "bbox": [
+          334.5,
+          197.8,
+          701.5,
+          435.8
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d027",
+        "class_name": "car",
+        "confidence": 0.0014407471753656864,
+        "bbox": [
+          3.25,
+          220.75,
+          160.35,
+          320.45
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d028",
+        "class_name": "car",
+        "confidence": 0.0012969202362000942,
+        "bbox": [
+          111.5,
+          175.025,
+          214.7,
+          246.575
+        ]
+      },
+      {
+        "detection_id": "00723dac8201a83e:d029",
+        "class_name": "car",
+        "confidence": 0.0010550832375884056,
+        "bbox": [
+          678.725,
+          220.375,
+          728.475,
+          273.625
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "0082b95745cb8ed5",
+    "detections": [
+      {
+        "detection_id": "0082b95745cb8ed5:d001",
+        "class_name": "car",
+        "confidence": 0.18590569496154785,
+        "bbox": [
+          0.0,
+          23.0,
+          490.8,
+          589.0
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d002",
+        "class_name": "car",
+        "confidence": 0.011808793991804123,
+        "bbox": [
+          22.0,
+          0.0,
+          943.6,
+          629.8
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d003",
+        "class_name": "car",
+        "confidence": 0.010096635669469833,
+        "bbox": [
+          292.85,
+          7.0,
+          478.35,
+          255.8
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d004",
+        "class_name": "car",
+        "confidence": 0.007607206702232361,
+        "bbox": [
+          1.7,
+          84.35,
+          284.9,
+          249.25
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d005",
+        "class_name": "car",
+        "confidence": 0.0023379921913146973,
+        "bbox": [
+          871.3625,
+          287.4375,
+          909.4375,
+          312.5625
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d006",
+        "class_name": "car",
+        "confidence": 0.0020826878026127815,
+        "bbox": [
+          0.0,
+          40.0,
+          491.6,
+          262.0
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d007",
+        "class_name": "car",
+        "confidence": 0.0011836923658847809,
+        "bbox": [
+          137.6,
+          13.9,
+          551.2,
+          401.7
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d008",
+        "class_name": "car",
+        "confidence": 0.001156733836978674,
+        "bbox": [
+          300.35,
+          184.025,
+          350.85,
+          240.775
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d009",
+        "class_name": "car",
+        "confidence": 0.0011383206583559513,
+        "bbox": [
+          278.8,
+          19.6,
+          669.2,
+          527.6
+        ]
+      },
+      {
+        "detection_id": "0082b95745cb8ed5:d010",
+        "class_name": "car",
+        "confidence": 0.0010195872746407986,
+        "bbox": [
+          183.8,
+          23.7,
+          889.8,
+          290.7
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "008637722500f239",
+    "detections": [
+      {
+        "detection_id": "008637722500f239:d001",
+        "class_name": "car",
+        "confidence": 0.758638858795166,
+        "bbox": [
+          709.8,
+          148.0,
+          1024.0,
+          408.4
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d002",
+        "class_name": "car",
+        "confidence": 0.7304477691650391,
+        "bbox": [
+          72.2,
+          193.0,
+          842.2,
+          608.6
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d003",
+        "class_name": "car",
+        "confidence": 0.26650846004486084,
+        "bbox": [
+          706.6625,
+          196.90625,
+          748.5375,
+          214.29375
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d004",
+        "class_name": "car",
+        "confidence": 0.26537609100341797,
+        "bbox": [
+          0.45,
+          155.45,
+          41.925,
+          233.75
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d005",
+        "class_name": "car",
+        "confidence": 0.033776357769966125,
+        "bbox": [
+          1001.21875,
+          289.7,
+          1024.0,
+          413.5
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d006",
+        "class_name": "car",
+        "confidence": 0.021065518260002136,
+        "bbox": [
+          0.0,
+          154.75,
+          77.775,
+          244.85
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d007",
+        "class_name": "car",
+        "confidence": 0.01745752990245819,
+        "bbox": [
+          699.85,
+          198.6125,
+          751.35,
+          230.5875
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d008",
+        "class_name": "car",
+        "confidence": 0.010959707200527191,
+        "bbox": [
+          3.0,
+          194.05,
+          215.2,
+          297.15
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d009",
+        "class_name": "car",
+        "confidence": 0.006044264882802963,
+        "bbox": [
+          950.675,
+          150.6,
+          1024.0,
+          429.4
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d010",
+        "class_name": "car",
+        "confidence": 0.0059854332357645035,
+        "bbox": [
+          703.475,
+          181.975,
+          772.525,
+          216.025
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d011",
+        "class_name": "car",
+        "confidence": 0.005376523360610008,
+        "bbox": [
+          995.6875,
+          167.6,
+          1024.0,
+          421.2
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d012",
+        "class_name": "car",
+        "confidence": 0.004875361919403076,
+        "bbox": [
+          0.0,
+          153.4,
+          129.75,
+          271.0
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d013",
+        "class_name": "car",
+        "confidence": 0.004692554473876953,
+        "bbox": [
+          991.9375,
+          145.6375,
+          1020.8625,
+          165.1625
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d014",
+        "class_name": "car",
+        "confidence": 0.004179172217845917,
+        "bbox": [
+          994.8625,
+          157.225,
+          1024.0,
+          226.775
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d015",
+        "class_name": "car",
+        "confidence": 0.003729097545146942,
+        "bbox": [
+          687.175,
+          192.075,
+          773.625,
+          244.325
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d016",
+        "class_name": "car",
+        "confidence": 0.0029914546757936478,
+        "bbox": [
+          0.0,
+          156.625,
+          27.45,
+          194.575
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d017",
+        "class_name": "car",
+        "confidence": 0.002785222604870796,
+        "bbox": [
+          1009.85,
+          144.13125,
+          1023.75,
+          167.86875
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d018",
+        "class_name": "car",
+        "confidence": 0.0026077860966324806,
+        "bbox": [
+          149.475,
+          227.6625,
+          240.125,
+          265.1375
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d019",
+        "class_name": "car",
+        "confidence": 0.0025918297469615936,
+        "bbox": [
+          735.15,
+          160.225,
+          863.25,
+          218.175
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d020",
+        "class_name": "car",
+        "confidence": 0.002531619742512703,
+        "bbox": [
+          662.375,
+          201.975,
+          756.825,
+          259.225
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d021",
+        "class_name": "car",
+        "confidence": 0.0023399926722049713,
+        "bbox": [
+          0.6,
+          164.45,
+          53.8,
+          293.95
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d022",
+        "class_name": "car",
+        "confidence": 0.001859402284026146,
+        "bbox": [
+          647.65,
+          198.09375,
+          750.75,
+          221.10625
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d023",
+        "class_name": "car",
+        "confidence": 0.0017338721081614494,
+        "bbox": [
+          712.3,
+          231.2,
+          835.7,
+          554.4
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d024",
+        "class_name": "car",
+        "confidence": 0.0015903739258646965,
+        "bbox": [
+          714.1,
+          177.9,
+          743.5,
+          203.7
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d025",
+        "class_name": "car",
+        "confidence": 0.0015406161546707153,
+        "bbox": [
+          743.5,
+          143.825,
+          1018.1,
+          204.175
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d026",
+        "class_name": "car",
+        "confidence": 0.0015058768913149834,
+        "bbox": [
+          619.1,
+          197.425,
+          772.9,
+          277.775
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d027",
+        "class_name": "car",
+        "confidence": 0.0013565020635724068,
+        "bbox": [
+          991.8,
+          108.675,
+          1022.6,
+          176.925
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d028",
+        "class_name": "car",
+        "confidence": 0.0012747114524245262,
+        "bbox": [
+          123.7,
+          232.875,
+          250.9,
+          283.525
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d029",
+        "class_name": "car",
+        "confidence": 0.001238510012626648,
+        "bbox": [
+          1007.85625,
+          251.35,
+          1024.0,
+          381.45
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d030",
+        "class_name": "car",
+        "confidence": 0.0011509470641613007,
+        "bbox": [
+          706.525,
+          194.375,
+          783.075,
+          224.425
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d031",
+        "class_name": "car",
+        "confidence": 0.001111379824578762,
+        "bbox": [
+          972.175,
+          141.775,
+          1021.425,
+          207.025
+        ]
+      },
+      {
+        "detection_id": "008637722500f239:d032",
+        "class_name": "car",
+        "confidence": 0.0010025054216384888,
+        "bbox": [
+          1003.05,
+          149.925,
+          1024.0,
+          202.075
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "0013ea2087020901",
+    "detections": []
+  },
+  {
+    "sample_id": "001a995c1e25d892",
+    "detections": [
+      {
+        "detection_id": "001a995c1e25d892:d001",
+        "class_name": "car",
+        "confidence": 0.0018090661615133286,
+        "bbox": [
+          398.85,
+          93.35,
+          509.15,
+          151.85
+        ]
+      },
+      {
+        "detection_id": "001a995c1e25d892:d002",
+        "class_name": "car",
+        "confidence": 0.0017625894397497177,
+        "bbox": [
+          215.95,
+          62.0125,
+          273.25,
+          87.3875
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "007384da2ed0464f",
+    "detections": [
+      {
+        "detection_id": "007384da2ed0464f:d001",
+        "class_name": "car",
+        "confidence": 0.006856095045804977,
+        "bbox": [
+          1001.05,
+          506.05625,
+          1024.0,
+          519.54375
+        ]
+      },
+      {
+        "detection_id": "007384da2ed0464f:d002",
+        "class_name": "car",
+        "confidence": 0.0023155510425567627,
+        "bbox": [
+          0.0,
+          289.5625,
+          16.65,
+          333.6375
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "00b0cb1fcb463c04",
+    "detections": [
+      {
+        "detection_id": "00b0cb1fcb463c04:d001",
+        "class_name": "car",
+        "confidence": 0.006021443754434586,
+        "bbox": [
+          169.6,
+          75.7,
+          887.2,
+          391.1
+        ]
+      },
+      {
+        "detection_id": "00b0cb1fcb463c04:d002",
+        "class_name": "car",
+        "confidence": 0.005256589502096176,
+        "bbox": [
+          149.0,
+          105.0,
+          712.6,
+          275.0
+        ]
+      },
+      {
+        "detection_id": "00b0cb1fcb463c04:d003",
+        "class_name": "car",
+        "confidence": 0.0023217983543872833,
+        "bbox": [
+          69.9,
+          216.5,
+          376.5,
+          595.5
+        ]
+      },
+      {
+        "detection_id": "00b0cb1fcb463c04:d004",
+        "class_name": "car",
+        "confidence": 0.0012279977090656757,
+        "bbox": [
+          139.6,
+          148.8,
+          438.4,
+          371.2
+        ]
+      },
+      {
+        "detection_id": "00b0cb1fcb463c04:d005",
+        "class_name": "car",
+        "confidence": 0.001184583641588688,
+        "bbox": [
+          225.1,
+          244.55,
+          350.9,
+          344.25
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "00bcc6e639a97904",
+    "detections": [
+      {
+        "detection_id": "00bcc6e639a97904:d001",
+        "class_name": "car",
+        "confidence": 0.10308897495269775,
+        "bbox": [
+          2.075,
+          368.45,
+          83.375,
+          495.55
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d002",
+        "class_name": "car",
+        "confidence": 0.0794227123260498,
+        "bbox": [
+          0.0,
+          398.75,
+          31.1,
+          493.25
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d003",
+        "class_name": "car",
+        "confidence": 0.05398663878440857,
+        "bbox": [
+          250.175,
+          551.725,
+          301.025,
+          613.875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d004",
+        "class_name": "car",
+        "confidence": 0.03924357891082764,
+        "bbox": [
+          948.875,
+          79.25,
+          1022.325,
+          133.15
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d005",
+        "class_name": "car",
+        "confidence": 0.03435283899307251,
+        "bbox": [
+          219.4125,
+          542.1875,
+          263.3875,
+          569.0125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d006",
+        "class_name": "car",
+        "confidence": 0.026167631149291992,
+        "bbox": [
+          513.2,
+          362.075,
+          594.8,
+          403.525
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d007",
+        "class_name": "car",
+        "confidence": 0.024360060691833496,
+        "bbox": [
+          102.4,
+          479.625,
+          215.8,
+          575.575
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d008",
+        "class_name": "car",
+        "confidence": 0.020307928323745728,
+        "bbox": [
+          14.975,
+          326.9,
+          74.925,
+          441.1
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d009",
+        "class_name": "car",
+        "confidence": 0.019748792052268982,
+        "bbox": [
+          264.425,
+          553.6875,
+          301.575,
+          591.1125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d010",
+        "class_name": "car",
+        "confidence": 0.014488652348518372,
+        "bbox": [
+          68.4,
+          497.9,
+          197.6,
+          613.3
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d011",
+        "class_name": "car",
+        "confidence": 0.013088509440422058,
+        "bbox": [
+          198.64375,
+          70.5,
+          218.95625,
+          91.1
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d012",
+        "class_name": "car",
+        "confidence": 0.013072080910205841,
+        "bbox": [
+          394.0,
+          447.15,
+          524.4,
+          510.45
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d013",
+        "class_name": "car",
+        "confidence": 0.01245323196053505,
+        "bbox": [
+          211.75,
+          544.825,
+          276.25,
+          603.975
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d014",
+        "class_name": "car",
+        "confidence": 0.011483952403068542,
+        "bbox": [
+          238.45,
+          538.8125,
+          266.35,
+          564.3875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d015",
+        "class_name": "car",
+        "confidence": 0.010653451085090637,
+        "bbox": [
+          18.675,
+          341.6625,
+          73.675,
+          392.7375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d016",
+        "class_name": "car",
+        "confidence": 0.010640695691108704,
+        "bbox": [
+          480.45,
+          361.9,
+          600.35,
+          438.9
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d017",
+        "class_name": "car",
+        "confidence": 0.009649436920881271,
+        "bbox": [
+          2.175,
+          562.125,
+          82.725,
+          654.675
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d018",
+        "class_name": "car",
+        "confidence": 0.00931042805314064,
+        "bbox": [
+          469.6,
+          365.225,
+          524.8,
+          400.375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d019",
+        "class_name": "car",
+        "confidence": 0.009230375289916992,
+        "bbox": [
+          364.2,
+          629.175,
+          570.2,
+          681.225
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d020",
+        "class_name": "car",
+        "confidence": 0.008747931569814682,
+        "bbox": [
+          194.5,
+          64.1625,
+          303.5,
+          95.0375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d021",
+        "class_name": "car",
+        "confidence": 0.008635617792606354,
+        "bbox": [
+          10.15,
+          444.2,
+          96.05,
+          521.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d022",
+        "class_name": "car",
+        "confidence": 0.008540883660316467,
+        "bbox": [
+          206.825,
+          538.95,
+          293.175,
+          658.65
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d023",
+        "class_name": "car",
+        "confidence": 0.008224792778491974,
+        "bbox": [
+          503.875,
+          362.4375,
+          564.925,
+          394.3625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d024",
+        "class_name": "car",
+        "confidence": 0.007728785276412964,
+        "bbox": [
+          241.95,
+          466.7125,
+          265.65,
+          508.4875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d025",
+        "class_name": "car",
+        "confidence": 0.00735950842499733,
+        "bbox": [
+          236.3625,
+          58.025,
+          281.2375,
+          77.175
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d026",
+        "class_name": "car",
+        "confidence": 0.007117532193660736,
+        "bbox": [
+          206.6875,
+          546.2875,
+          255.7125,
+          583.3125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d027",
+        "class_name": "car",
+        "confidence": 0.006897591054439545,
+        "bbox": [
+          463.8,
+          368.025,
+          526.6,
+          447.175
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d028",
+        "class_name": "car",
+        "confidence": 0.006712749600410461,
+        "bbox": [
+          386.7125,
+          455.525,
+          425.6875,
+          498.875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d029",
+        "class_name": "car",
+        "confidence": 0.006188828498125076,
+        "bbox": [
+          555.25,
+          424.9,
+          666.35,
+          540.7
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d030",
+        "class_name": "car",
+        "confidence": 0.005911588668823242,
+        "bbox": [
+          173.1125,
+          60.6125,
+          224.2875,
+          84.1875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d031",
+        "class_name": "car",
+        "confidence": 0.005813196301460266,
+        "bbox": [
+          965.675,
+          73.6125,
+          1018.325,
+          93.1875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d032",
+        "class_name": "car",
+        "confidence": 0.005808547139167786,
+        "bbox": [
+          2.1,
+          473.375,
+          70.9,
+          561.825
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d033",
+        "class_name": "car",
+        "confidence": 0.005630917847156525,
+        "bbox": [
+          944.45,
+          77.05,
+          1024.0,
+          189.35
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d034",
+        "class_name": "car",
+        "confidence": 0.005616042762994766,
+        "bbox": [
+          166.8125,
+          63.4625,
+          202.5875,
+          95.7375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d035",
+        "class_name": "car",
+        "confidence": 0.005360506474971771,
+        "bbox": [
+          263.5125,
+          58.0375,
+          310.0875,
+          75.9625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d036",
+        "class_name": "car",
+        "confidence": 0.0053040459752082825,
+        "bbox": [
+          71.6,
+          433.175,
+          100.6,
+          484.425
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d037",
+        "class_name": "car",
+        "confidence": 0.005125701427459717,
+        "bbox": [
+          191.575,
+          68.95625,
+          255.225,
+          92.24375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d038",
+        "class_name": "car",
+        "confidence": 0.005058161914348602,
+        "bbox": [
+          250.1125,
+          548.2875,
+          300.2875,
+          573.3125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d039",
+        "class_name": "car",
+        "confidence": 0.005017206072807312,
+        "bbox": [
+          231.175,
+          547.35,
+          299.625,
+          587.85
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d040",
+        "class_name": "car",
+        "confidence": 0.004667043685913086,
+        "bbox": [
+          73.15625,
+          452.525,
+          94.34375,
+          489.075
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d041",
+        "class_name": "car",
+        "confidence": 0.0046037063002586365,
+        "bbox": [
+          644.6625,
+          427.9625,
+          694.5375,
+          466.4375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d042",
+        "class_name": "car",
+        "confidence": 0.004571288824081421,
+        "bbox": [
+          481.2375,
+          371.55,
+          525.1625,
+          420.45
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d043",
+        "class_name": "car",
+        "confidence": 0.004456412047147751,
+        "bbox": [
+          529.1,
+          366.075,
+          613.3,
+          427.525
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d044",
+        "class_name": "car",
+        "confidence": 0.004454076290130615,
+        "bbox": [
+          82.325,
+          448.7875,
+          135.875,
+          477.6125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d045",
+        "class_name": "car",
+        "confidence": 0.0043420009315013885,
+        "bbox": [
+          196.8625,
+          63.43125,
+          222.3375,
+          85.36875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d046",
+        "class_name": "car",
+        "confidence": 0.0041643306612968445,
+        "bbox": [
+          965.55,
+          75.6875,
+          1016.85,
+          115.1125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d047",
+        "class_name": "car",
+        "confidence": 0.004158586263656616,
+        "bbox": [
+          508.9,
+          385.525,
+          580.7,
+          465.675
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d048",
+        "class_name": "car",
+        "confidence": 0.004096180200576782,
+        "bbox": [
+          541.3125,
+          364.05,
+          591.4875,
+          391.15
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d049",
+        "class_name": "car",
+        "confidence": 0.003968559205532074,
+        "bbox": [
+          24.325,
+          384.325,
+          77.425,
+          440.475
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d050",
+        "class_name": "car",
+        "confidence": 0.0038549192249774933,
+        "bbox": [
+          519.5,
+          615.3625,
+          547.7,
+          642.2375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d051",
+        "class_name": "car",
+        "confidence": 0.0038033779710531235,
+        "bbox": [
+          59.65,
+          586.7,
+          210.55,
+          652.5
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d052",
+        "class_name": "car",
+        "confidence": 0.0037493929266929626,
+        "bbox": [
+          0.0,
+          491.975,
+          40.3625,
+          569.625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d053",
+        "class_name": "car",
+        "confidence": 0.0034358203411102295,
+        "bbox": [
+          131.6625,
+          372.825,
+          174.1375,
+          435.975
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d054",
+        "class_name": "car",
+        "confidence": 0.003232872113585472,
+        "bbox": [
+          72.75,
+          405.9,
+          91.45,
+          454.9
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d055",
+        "class_name": "car",
+        "confidence": 0.0030629560351371765,
+        "bbox": [
+          645.5,
+          443.0,
+          694.5,
+          523.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d056",
+        "class_name": "car",
+        "confidence": 0.002931486815214157,
+        "bbox": [
+          250.2875,
+          609.7375,
+          288.5125,
+          659.8625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d057",
+        "class_name": "car",
+        "confidence": 0.002880055457353592,
+        "bbox": [
+          229.3,
+          52.9875,
+          312.7,
+          81.8125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d058",
+        "class_name": "car",
+        "confidence": 0.0028224997222423553,
+        "bbox": [
+          177.35,
+          541.15625,
+          217.25,
+          565.24375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d059",
+        "class_name": "car",
+        "confidence": 0.0026398301124572754,
+        "bbox": [
+          566.84375,
+          641.09375,
+          586.75625,
+          655.70625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d060",
+        "class_name": "car",
+        "confidence": 0.0026144087314605713,
+        "bbox": [
+          20.275,
+          361.3375,
+          74.475,
+          412.2625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d061",
+        "class_name": "car",
+        "confidence": 0.0026115914806723595,
+        "bbox": [
+          949.6,
+          131.6,
+          1023.2,
+          230.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d062",
+        "class_name": "car",
+        "confidence": 0.0024101128801703453,
+        "bbox": [
+          43.925,
+          447.275,
+          101.375,
+          501.525
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d063",
+        "class_name": "car",
+        "confidence": 0.0023652976378798485,
+        "bbox": [
+          312.7,
+          413.4125,
+          353.3,
+          444.9875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d064",
+        "class_name": "car",
+        "confidence": 0.0023323148488998413,
+        "bbox": [
+          61.95,
+          394.4,
+          98.85,
+          486.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d065",
+        "class_name": "car",
+        "confidence": 0.002316904254257679,
+        "bbox": [
+          171.125,
+          68.4875,
+          268.875,
+          102.3125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d066",
+        "class_name": "car",
+        "confidence": 0.002310996875166893,
+        "bbox": [
+          146.45,
+          57.05,
+          210.75,
+          99.35
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d067",
+        "class_name": "car",
+        "confidence": 0.002262938767671585,
+        "bbox": [
+          24.45,
+          476.1875,
+          87.15,
+          525.4125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d068",
+        "class_name": "car",
+        "confidence": 0.002255793660879135,
+        "bbox": [
+          618.475,
+          512.0125,
+          653.525,
+          554.3875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d069",
+        "class_name": "car",
+        "confidence": 0.0022285953164100647,
+        "bbox": [
+          21.5875,
+          497.7625,
+          63.1625,
+          539.0375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d070",
+        "class_name": "car",
+        "confidence": 0.00221281498670578,
+        "bbox": [
+          1.175,
+          394.1,
+          29.9,
+          443.5
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d071",
+        "class_name": "car",
+        "confidence": 0.0021621771156787872,
+        "bbox": [
+          238.9875,
+          534.2375,
+          289.0125,
+          568.9625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d072",
+        "class_name": "car",
+        "confidence": 0.0020401477813720703,
+        "bbox": [
+          94.8,
+          392.025,
+          164.8,
+          471.975
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d073",
+        "class_name": "car",
+        "confidence": 0.0020206393674016,
+        "bbox": [
+          73.49375,
+          462.65,
+          98.00625,
+          522.95
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d074",
+        "class_name": "car",
+        "confidence": 0.002002112567424774,
+        "bbox": [
+          114.175,
+          479.475,
+          204.225,
+          532.525
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d075",
+        "class_name": "car",
+        "confidence": 0.001940712332725525,
+        "bbox": [
+          261.45,
+          62.425,
+          318.15,
+          86.375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d076",
+        "class_name": "car",
+        "confidence": 0.001918042078614235,
+        "bbox": [
+          0.1125,
+          501.675,
+          18.625,
+          570.325
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d077",
+        "class_name": "car",
+        "confidence": 0.0018962845206260681,
+        "bbox": [
+          531.8,
+          378.3,
+          636.2,
+          484.9
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d078",
+        "class_name": "car",
+        "confidence": 0.0018016928806900978,
+        "bbox": [
+          29.65,
+          349.2,
+          127.85,
+          484.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d079",
+        "class_name": "car",
+        "confidence": 0.001780725084245205,
+        "bbox": [
+          545.1375,
+          370.0125,
+          591.6625,
+          419.5875
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d080",
+        "class_name": "car",
+        "confidence": 0.001763046719133854,
+        "bbox": [
+          488.31875,
+          421.8,
+          510.88125,
+          452.6
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d081",
+        "class_name": "car",
+        "confidence": 0.0017379876226186752,
+        "bbox": [
+          169.525,
+          516.0,
+          258.475,
+          575.2
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d082",
+        "class_name": "car",
+        "confidence": 0.0017201714217662811,
+        "bbox": [
+          470.3875,
+          392.0,
+          511.2125,
+          451.2
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d083",
+        "class_name": "car",
+        "confidence": 0.001708097755908966,
+        "bbox": [
+          501.2375,
+          411.875,
+          549.1625,
+          488.125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d084",
+        "class_name": "car",
+        "confidence": 0.0017076474614441395,
+        "bbox": [
+          502.8625,
+          426.85,
+          533.9375,
+          472.35
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d085",
+        "class_name": "car",
+        "confidence": 0.00170113705098629,
+        "bbox": [
+          5.7125,
+          396.075,
+          55.2375,
+          455.125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d086",
+        "class_name": "car",
+        "confidence": 0.0016360906884074211,
+        "bbox": [
+          183.325,
+          74.21875,
+          212.275,
+          98.98125
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d087",
+        "class_name": "car",
+        "confidence": 0.0016056075692176819,
+        "bbox": [
+          7.675,
+          297.65,
+          65.975,
+          402.35
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d088",
+        "class_name": "car",
+        "confidence": 0.001573293935507536,
+        "bbox": [
+          7.6375,
+          481.0,
+          49.1125,
+          535.0
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d089",
+        "class_name": "car",
+        "confidence": 0.001536528579890728,
+        "bbox": [
+          0.75,
+          553.5,
+          191.75,
+          657.7
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d090",
+        "class_name": "car",
+        "confidence": 0.0014267610386013985,
+        "bbox": [
+          1005.03125,
+          255.625,
+          1023.76875,
+          279.575
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d091",
+        "class_name": "car",
+        "confidence": 0.001414093654602766,
+        "bbox": [
+          90.15,
+          165.15,
+          236.65,
+          281.25
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d092",
+        "class_name": "car",
+        "confidence": 0.0013787574134767056,
+        "bbox": [
+          388.75,
+          650.75,
+          540.85,
+          682.05
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d093",
+        "class_name": "car",
+        "confidence": 0.0013774614781141281,
+        "bbox": [
+          992.4,
+          247.475,
+          1023.6,
+          293.325
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d094",
+        "class_name": "car",
+        "confidence": 0.0013701878488063812,
+        "bbox": [
+          1.0375,
+          451.8625,
+          34.0875,
+          493.7375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d095",
+        "class_name": "car",
+        "confidence": 0.0013237516395747662,
+        "bbox": [
+          35.175,
+          364.65,
+          93.425,
+          461.75
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d096",
+        "class_name": "car",
+        "confidence": 0.0012949034571647644,
+        "bbox": [
+          0.0,
+          602.05,
+          40.575,
+          681.95
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d097",
+        "class_name": "car",
+        "confidence": 0.0012922221794724464,
+        "bbox": [
+          79.7,
+          436.4625,
+          158.7,
+          474.7375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d098",
+        "class_name": "car",
+        "confidence": 0.0012414264492690563,
+        "bbox": [
+          3.1,
+          282.5,
+          156.3,
+          484.7
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d099",
+        "class_name": "car",
+        "confidence": 0.001239599660038948,
+        "bbox": [
+          154.725,
+          501.875,
+          219.675,
+          575.725
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d100",
+        "class_name": "car",
+        "confidence": 0.0012084143236279488,
+        "bbox": [
+          1008.99375,
+          81.65,
+          1024.0,
+          117.15
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d101",
+        "class_name": "car",
+        "confidence": 0.0012001432478427887,
+        "bbox": [
+          643.925,
+          473.425,
+          682.475,
+          527.375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d102",
+        "class_name": "car",
+        "confidence": 0.0011919918470084667,
+        "bbox": [
+          2.0625,
+          303.45,
+          41.6875,
+          466.15
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d103",
+        "class_name": "car",
+        "confidence": 0.0011655897833406925,
+        "bbox": [
+          521.6375,
+          424.4375,
+          565.5625,
+          475.5625
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d104",
+        "class_name": "car",
+        "confidence": 0.0011451952159404755,
+        "bbox": [
+          840.65,
+          90.425,
+          885.75,
+          127.575
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d105",
+        "class_name": "car",
+        "confidence": 0.001138925552368164,
+        "bbox": [
+          24.6875,
+          493.125,
+          69.7625,
+          521.275
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d106",
+        "class_name": "car",
+        "confidence": 0.0010655410587787628,
+        "bbox": [
+          195.725,
+          55.825,
+          281.875,
+          85.375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d107",
+        "class_name": "car",
+        "confidence": 0.0010601766407489777,
+        "bbox": [
+          1006.05625,
+          535.0,
+          1022.74375,
+          568.2
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d108",
+        "class_name": "car",
+        "confidence": 0.0010516997426748276,
+        "bbox": [
+          503.1,
+          369.9,
+          564.1,
+          425.3
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d109",
+        "class_name": "car",
+        "confidence": 0.0010477006435394287,
+        "bbox": [
+          0.0,
+          357.95,
+          35.3375,
+          447.65
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d110",
+        "class_name": "car",
+        "confidence": 0.0010454338043928146,
+        "bbox": [
+          945.25,
+          137.6,
+          1022.75,
+          368.8
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d111",
+        "class_name": "car",
+        "confidence": 0.001038145273923874,
+        "bbox": [
+          247.0375,
+          558.4,
+          297.7625,
+          670.4
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d112",
+        "class_name": "car",
+        "confidence": 0.0010136319324374199,
+        "bbox": [
+          153.89375,
+          378.3625,
+          175.10625,
+          425.6375
+        ]
+      },
+      {
+        "detection_id": "00bcc6e639a97904:d113",
+        "class_name": "car",
+        "confidence": 0.001008225604891777,
+        "bbox": [
+          225.0875,
+          67.95625,
+          274.9125,
+          90.04375
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "00c5be8db0e25f5e",
+    "detections": []
+  },
+  {
+    "sample_id": "00dc0530e6779ca6",
+    "detections": [
+      {
+        "detection_id": "00dc0530e6779ca6:d001",
+        "class_name": "car",
+        "confidence": 0.026774078607559204,
+        "bbox": [
+          2.1,
+          420.4,
+          382.7,
+          661.2
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d002",
+        "class_name": "car",
+        "confidence": 0.025007829070091248,
+        "bbox": [
+          0.0,
+          191.0,
+          683.0,
+          849.0
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d003",
+        "class_name": "car",
+        "confidence": 0.02320808172225952,
+        "bbox": [
+          562.95,
+          226.1,
+          677.85,
+          379.1
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d004",
+        "class_name": "car",
+        "confidence": 0.016639769077301025,
+        "bbox": [
+          514.6,
+          290.3,
+          669.4,
+          398.5
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d005",
+        "class_name": "car",
+        "confidence": 0.015007108449935913,
+        "bbox": [
+          573.95,
+          316.8,
+          681.25,
+          435.6
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d006",
+        "class_name": "car",
+        "confidence": 0.010356426239013672,
+        "bbox": [
+          0.4,
+          76.4,
+          309.6,
+          664.8
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d007",
+        "class_name": "car",
+        "confidence": 0.0073766037821769714,
+        "bbox": [
+          1.8,
+          126.3,
+          225.0,
+          419.7
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d008",
+        "class_name": "car",
+        "confidence": 0.00694701075553894,
+        "bbox": [
+          0.0,
+          278.9,
+          39.925,
+          423.1
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d009",
+        "class_name": "car",
+        "confidence": 0.006342429667711258,
+        "bbox": [
+          618.525,
+          303.275,
+          683.0,
+          382.325
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d010",
+        "class_name": "car",
+        "confidence": 0.006032124161720276,
+        "bbox": [
+          508.05,
+          328.1,
+          615.15,
+          410.7
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d011",
+        "class_name": "car",
+        "confidence": 0.005863592028617859,
+        "bbox": [
+          589.025,
+          274.35,
+          680.575,
+          362.45
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d012",
+        "class_name": "car",
+        "confidence": 0.004907622933387756,
+        "bbox": [
+          146.8,
+          486.95,
+          387.6,
+          629.85
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d013",
+        "class_name": "car",
+        "confidence": 0.004696473479270935,
+        "bbox": [
+          640.8,
+          299.775,
+          683.0,
+          352.625
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d014",
+        "class_name": "car",
+        "confidence": 0.0034335236996412277,
+        "bbox": [
+          512.25,
+          321.575,
+          573.35,
+          380.025
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d015",
+        "class_name": "car",
+        "confidence": 0.003035016357898712,
+        "bbox": [
+          545.6,
+          304.775,
+          643.2,
+          372.825
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d016",
+        "class_name": "car",
+        "confidence": 0.0029413579031825066,
+        "bbox": [
+          251.3,
+          497.1,
+          356.7,
+          609.3
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d017",
+        "class_name": "car",
+        "confidence": 0.0028745904564857483,
+        "bbox": [
+          486.1,
+          273.2,
+          681.9,
+          490.8
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d018",
+        "class_name": "car",
+        "confidence": 0.002455618232488632,
+        "bbox": [
+          522.425,
+          370.575,
+          596.775,
+          416.225
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d019",
+        "class_name": "car",
+        "confidence": 0.0021623335778713226,
+        "bbox": [
+          579.525,
+          345.325,
+          658.875,
+          416.275
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d020",
+        "class_name": "car",
+        "confidence": 0.002138584852218628,
+        "bbox": [
+          0.0,
+          333.8,
+          29.375,
+          422.6
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d021",
+        "class_name": "car",
+        "confidence": 0.0020231371745467186,
+        "bbox": [
+          274.825,
+          352.575,
+          339.575,
+          415.425
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d022",
+        "class_name": "car",
+        "confidence": 0.0019917581230401993,
+        "bbox": [
+          0.0,
+          225.6,
+          154.9,
+          412.4
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d023",
+        "class_name": "car",
+        "confidence": 0.0019637569785118103,
+        "bbox": [
+          117.75,
+          185.0,
+          293.85,
+          611.0
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d024",
+        "class_name": "car",
+        "confidence": 0.0017276164144277573,
+        "bbox": [
+          132.2,
+          347.6,
+          273.0,
+          511.6
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d025",
+        "class_name": "car",
+        "confidence": 0.0016623632982373238,
+        "bbox": [
+          2.15,
+          437.4,
+          105.05,
+          618.6
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d026",
+        "class_name": "car",
+        "confidence": 0.0014229454100131989,
+        "bbox": [
+          58.4,
+          325.2,
+          312.8,
+          555.6
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d027",
+        "class_name": "car",
+        "confidence": 0.001360960304737091,
+        "bbox": [
+          0.0,
+          461.8,
+          217.3,
+          683.8
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d028",
+        "class_name": "car",
+        "confidence": 0.0012919194996356964,
+        "bbox": [
+          11.25,
+          271.175,
+          144.75,
+          365.625
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d029",
+        "class_name": "car",
+        "confidence": 0.00129028782248497,
+        "bbox": [
+          660.60625,
+          305.45,
+          683.0,
+          343.35
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d030",
+        "class_name": "car",
+        "confidence": 0.0012556836009025574,
+        "bbox": [
+          584.3,
+          150.6,
+          680.5,
+          345.8
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d031",
+        "class_name": "car",
+        "confidence": 0.0011842455714941025,
+        "bbox": [
+          1.1,
+          431.55,
+          78.1,
+          543.65
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d032",
+        "class_name": "car",
+        "confidence": 0.0011668489314615726,
+        "bbox": [
+          189.0,
+          503.65,
+          324.6,
+          606.75
+        ]
+      },
+      {
+        "detection_id": "00dc0530e6779ca6:d033",
+        "class_name": "car",
+        "confidence": 0.0010745013132691383,
+        "bbox": [
+          630.375,
+          268.275,
+          680.025,
+          344.525
+        ]
+      }
+    ]
+  },
+  {
+    "sample_id": "013b99371484d3d5",
+    "detections": []
+  }
+]

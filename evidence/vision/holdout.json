@@ -1,0 +1,1286 @@
+{
+  "seed": "CR-01-v1",
+  "status": "METADATA ONLY",
+  "annotations": "Open Images, Google LLC, CC BY 4.0",
+  "input_sha256": {
+    "metadata.csv": "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17",
+    "boxes.csv": "d8bbd59410af14835d7733165a7bb8a3f0213981b22dd5077b0b9f7878991ff2",
+    "human_labels.csv": "d5ff236d3cdbba36dac1ee6f7fdf9a26934205cbec5b933b0872722e2b6d3417"
+  },
+  "candidates": [
+    {
+      "sample_id": "4920eb648565479c",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.0,
+          0.9453125,
+          0.85833335
+        ]
+      ]
+    },
+    {
+      "sample_id": "08402b0168fd57f0",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sample_id": "bacc80fafc0566c3",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.10625,
+          0.25625,
+          0.865625,
+          0.8333333
+        ]
+      ]
+    },
+    {
+      "sample_id": "1f59e128787f0050",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0421875,
+          0.18125,
+          0.971875,
+          0.77708334
+        ]
+      ]
+    },
+    {
+      "sample_id": "04d99f31fa5f4602",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.14306785,
+          0.5199115,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sample_id": "7380fabf69883769",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.15929204,
+          0.27654868,
+          0.8495575,
+          0.8716814
+        ]
+      ]
+    },
+    {
+      "sample_id": "4c742bd439feacef",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.171875,
+          0.36875,
+          0.2125,
+          0.39791667
+        ],
+        [
+          0.2390625,
+          0.37708333,
+          0.2859375,
+          0.40416667
+        ],
+        [
+          0.2546875,
+          0.39166668,
+          0.2984375,
+          0.43541667
+        ],
+        [
+          0.3515625,
+          0.39375,
+          0.396875,
+          0.4375
+        ],
+        [
+          0.3796875,
+          0.475,
+          0.434375,
+          0.53541666
+        ],
+        [
+          0.4109375,
+          0.42291668,
+          0.4625,
+          0.475
+        ],
+        [
+          0.46875,
+          0.45416668,
+          0.5234375,
+          0.53333336
+        ],
+        [
+          0.5359375,
+          0.54791665,
+          0.596875,
+          0.62083334
+        ],
+        [
+          0.55625,
+          0.625,
+          0.628125,
+          0.70208335
+        ],
+        [
+          0.55625,
+          0.70625,
+          0.6484375,
+          0.80625
+        ],
+        [
+          0.5578125,
+          0.8208333,
+          0.6828125,
+          0.98125
+        ],
+        [
+          0.559375,
+          0.49583334,
+          0.6265625,
+          0.55833334
+        ],
+        [
+          0.7,
+          0.62916666,
+          0.784375,
+          0.71875
+        ]
+      ]
+    },
+    {
+      "sample_id": "2101b3f4d9d0b27d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.002096436,
+          0.9968896,
+          0.9392034
+        ]
+      ]
+    },
+    {
+      "sample_id": "6c82dbfb56d70187",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.13541667,
+          0.8890625,
+          0.95625
+        ]
+      ]
+    },
+    {
+      "sample_id": "54ebca2064066a49",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.15486726,
+          0.090707965,
+          0.9218289,
+          0.96681416
+        ]
+      ]
+    },
+    {
+      "sample_id": "b2d2968e52c9d03b",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.1234375,
+          0.0625,
+          0.9140625,
+          0.76875
+        ]
+      ]
+    },
+    {
+      "sample_id": "b5ccc7f3df2793cf",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0018484289,
+          0.3515901,
+          0.38077635,
+          0.5583039
+        ],
+        [
+          0.029574862,
+          0.3833922,
+          0.98521256,
+          0.81272084
+        ],
+        [
+          0.41959333,
+          0.34982333,
+          0.64695007,
+          0.37985864
+        ],
+        [
+          0.65619224,
+          0.3533569,
+          1.0,
+          0.524735
+        ]
+      ]
+    },
+    {
+      "sample_id": "5b4f12b62785614c",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.03787879,
+          0.019354839,
+          0.99242425,
+          0.9741936
+        ]
+      ]
+    },
+    {
+      "sample_id": "3d6bf998757a6133",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.29364005,
+          0.23855421,
+          0.56562924,
+          0.45783132
+        ],
+        [
+          0.40324762,
+          0.33734939,
+          0.78213805,
+          0.8385542
+        ]
+      ]
+    },
+    {
+      "sample_id": "a653821c3dd933e2",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.35920578,
+          0.16606498,
+          0.46389893
+        ],
+        [
+          0.045126352,
+          0.23646209,
+          0.9729242,
+          0.95126355
+        ]
+      ]
+    },
+    {
+      "sample_id": "c3d45285ebca1f6d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.1234375,
+          0.16041666,
+          0.8859375,
+          0.81875
+        ]
+      ]
+    },
+    {
+      "sample_id": "13ae16ba47e11f9b",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0359375,
+          0.14583333,
+          0.1234375,
+          0.25416666
+        ],
+        [
+          0.0375,
+          0.16041666,
+          0.48125,
+          0.34583333
+        ],
+        [
+          0.115625,
+          0.2125,
+          0.875,
+          0.8020833
+        ],
+        [
+          0.54375,
+          0.14583333,
+          0.7,
+          0.20208333
+        ],
+        [
+          0.55,
+          0.16666667,
+          0.8640625,
+          0.29375
+        ],
+        [
+          0.7296875,
+          0.125,
+          0.9015625,
+          0.2125
+        ]
+      ]
+    },
+    {
+      "sample_id": "7aa46347c2dcd10f",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.011220196,
+          0.034883723,
+          0.9887798,
+          0.9395349
+        ]
+      ]
+    },
+    {
+      "sample_id": "e5797e84ecdca78e",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.25981057,
+          0.27710843,
+          0.77401894,
+          0.78313255
+        ]
+      ]
+    },
+    {
+      "sample_id": "821c87e2f50f7842",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.1402715,
+          0.26118326,
+          0.44117647
+        ],
+        [
+          0.21356422,
+          0.09049774,
+          0.9235209,
+          0.9660633
+        ],
+        [
+          0.86580086,
+          0.14705883,
+          1.0,
+          0.49321267
+        ]
+      ]
+    },
+    {
+      "sample_id": "d8882ab79f85e55d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.09843081,
+          0.16894977,
+          0.9058488,
+          0.826484
+        ]
+      ]
+    },
+    {
+      "sample_id": "4e217d8a0f2f42d3",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0828125,
+          0.079166666,
+          0.9859375,
+          0.9875
+        ]
+      ]
+    },
+    {
+      "sample_id": "25f15a4e720d1aff",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.042035397,
+          1.0,
+          0.9867257
+        ]
+      ]
+    },
+    {
+      "sample_id": "52ce9aa735b4996d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.060416665,
+          0.975,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sample_id": "cb4b754537798d23",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.2549889,
+          0.08235294,
+          0.58314854
+        ],
+        [
+          0.060294118,
+          0.13747229,
+          0.76617646,
+          0.9157428
+        ],
+        [
+          0.5764706,
+          0.32815966,
+          1.0,
+          0.827051
+        ]
+      ]
+    },
+    {
+      "sample_id": "976525d3c3d6b73c",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0140625,
+          0.20833333,
+          0.9640625,
+          0.9458333
+        ]
+      ]
+    },
+    {
+      "sample_id": "9cb681898bffdb0b",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.09375,
+          0.2613909,
+          0.92527175,
+          0.87529975
+        ]
+      ]
+    },
+    {
+      "sample_id": "37918bff8014a125",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.30213904,
+          0.2804878,
+          0.71925133,
+          0.9
+        ]
+      ]
+    },
+    {
+      "sample_id": "8bc93166ab442464",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.2699115,
+          0.32300884,
+          0.7942478
+        ],
+        [
+          0.1460177,
+          0.24115044,
+          0.859882,
+          0.8141593
+        ]
+      ]
+    },
+    {
+      "sample_id": "c094196391df243d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.118072286,
+          0.17861976,
+          0.426506
+        ],
+        [
+          0.135318,
+          0.13493976,
+          0.9742896,
+          0.83614457
+        ]
+      ]
+    },
+    {
+      "sample_id": "981f7f261d10fee7",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.054572273,
+          0.022123894,
+          0.93510324,
+          0.96902657
+        ]
+      ]
+    },
+    {
+      "sample_id": "a122f1e659051695",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.14390603,
+          0.18888889,
+          0.88986784,
+          0.7355555
+        ]
+      ]
+    },
+    {
+      "sample_id": "7138983b64fb00d2",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.034416825,
+          1.0,
+          0.83173996
+        ]
+      ]
+    },
+    {
+      "sample_id": "fe50462b3e5300ee",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0203125,
+          0.15208334,
+          0.953125,
+          0.96666664
+        ],
+        [
+          0.4875,
+          0.09791667,
+          1.0,
+          0.40833333
+        ],
+        [
+          0.7296875,
+          0.08958333,
+          1.0,
+          0.23541667
+        ],
+        [
+          0.9140625,
+          0.077083334,
+          1.0,
+          0.15
+        ]
+      ]
+    },
+    {
+      "sample_id": "0bc78b88c42941fd",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.53333336,
+          0.296875,
+          0.9145833
+        ],
+        [
+          0.046875,
+          0.48958334,
+          0.2703125,
+          0.62083334
+        ],
+        [
+          0.5,
+          0.59166664,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sample_id": "b3acee14af42cbed",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.026988637,
+          0.032183908,
+          0.90909094,
+          0.9034483
+        ]
+      ]
+    },
+    {
+      "sample_id": "090daae2cdaddc57",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.31364277,
+          0.3364269,
+          0.9493671,
+          0.8677494
+        ]
+      ]
+    },
+    {
+      "sample_id": "dddd6279b633d7ab",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.1179941,
+          0.07522124,
+          0.97640115,
+          0.8783186
+        ]
+      ]
+    },
+    {
+      "sample_id": "afd5ec255620affa",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.2406181,
+          0.092920355,
+          0.33333334
+        ],
+        [
+          0.0899705,
+          0.25165564,
+          0.21976401,
+          0.33333334
+        ],
+        [
+          0.18584071,
+          0.27152318,
+          0.8584071,
+          0.7593819
+        ],
+        [
+          0.48820058,
+          0.2406181,
+          0.6578171,
+          0.3642384
+        ]
+      ]
+    },
+    {
+      "sample_id": "23698d4b7ec48819",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.09166667,
+          0.41875,
+          0.3375
+        ],
+        [
+          0.0265625,
+          0.32916668,
+          0.96875,
+          0.71875
+        ],
+        [
+          0.5890625,
+          0.14583333,
+          1.0,
+          0.375
+        ]
+      ]
+    },
+    {
+      "sample_id": "32945d08e146970a",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0484375,
+          0.010416667,
+          1.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "sample_id": "778639bddcda3e9f",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.07941177,
+          0.09312639,
+          0.95,
+          0.9290466
+        ]
+      ]
+    },
+    {
+      "sample_id": "0dff5becb0f6c70d",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.10840708,
+          0.0147492625,
+          0.23672566
+        ],
+        [
+          0.048672568,
+          0.09955752,
+          0.93510324,
+          0.90707964
+        ]
+      ]
+    },
+    {
+      "sample_id": "b9908053bb59bdb2",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.06875,
+          0.15416667,
+          0.8484375,
+          0.8375
+        ]
+      ]
+    },
+    {
+      "sample_id": "e2972762bf5641b1",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.03382353,
+          0.124168515,
+          0.85588235,
+          0.9711752
+        ],
+        [
+          0.46470588,
+          0.079822615,
+          0.6735294,
+          0.20399113
+        ],
+        [
+          0.80588233,
+          0.05321508,
+          1.0,
+          0.2195122
+        ]
+      ]
+    },
+    {
+      "sample_id": "57d9c9676b31ea78",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.13747229,
+          0.24300441,
+          0.5898004
+        ],
+        [
+          0.067746684,
+          0.033259425,
+          0.9072165,
+          0.7383592
+        ]
+      ]
+    },
+    {
+      "sample_id": "1c92fdf4ef1959ef",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.028125,
+          0.30833334,
+          1.0,
+          0.8625
+        ],
+        [
+          0.0,
+          0.1875,
+          0.7171875,
+          0.59791666
+        ]
+      ]
+    },
+    {
+      "sample_id": "4b5db81b7145ad1e",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.44223827,
+          0.7436823,
+          0.4891697,
+          0.77978337
+        ],
+        [
+          0.7689531,
+          0.7454874,
+          0.8212996,
+          0.8465704
+        ],
+        [
+          0.79602885,
+          0.74187726,
+          0.99819493,
+          0.88447654
+        ]
+      ]
+    },
+    {
+      "sample_id": "228bd52bbe043677",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0125,
+          0.24583334,
+          0.0953125,
+          0.29375
+        ],
+        [
+          0.1375,
+          0.23958333,
+          0.209375,
+          0.28125
+        ],
+        [
+          0.278125,
+          0.23333333,
+          0.3390625,
+          0.29166666
+        ],
+        [
+          0.3234375,
+          0.16666667,
+          0.721875,
+          0.54583335
+        ],
+        [
+          0.625,
+          0.21666667,
+          0.6921875,
+          0.29166666
+        ],
+        [
+          0.71875,
+          0.17291667,
+          0.9953125,
+          0.4
+        ]
+      ]
+    },
+    {
+      "sample_id": "1652b5c7df2b8ed5",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.109144546,
+          0.3141593,
+          0.780236,
+          0.8738938
+        ]
+      ]
+    },
+    {
+      "sample_id": "e2c07071e9546b66",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.28761062,
+          0.120943956,
+          0.5707965
+        ],
+        [
+          0.03539823,
+          0.25,
+          0.88495576,
+          0.7234513
+        ],
+        [
+          0.83923304,
+          0.32743362,
+          0.9985251,
+          0.54867256
+        ]
+      ]
+    },
+    {
+      "sample_id": "71a185a42f17f5de",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.06480305,
+          0.20308483,
+          0.9555273,
+          0.8277635
+        ],
+        [
+          0.7357052,
+          0.102827765,
+          0.9758577,
+          0.6143959
+        ]
+      ]
+    },
+    {
+      "sample_id": "508f0a75156e5fd4",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0014771048,
+          0.5562914,
+          0.82865584,
+          0.9602649
+        ],
+        [
+          0.85081244,
+          0.589404,
+          0.9704579,
+          0.83222955
+        ]
+      ]
+    },
+    {
+      "sample_id": "f9c133d22b625ccb",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.1140625,
+          0.29166666,
+          0.96875,
+          0.68958336
+        ],
+        [
+          0.2859375,
+          0.24583334,
+          0.81875,
+          0.4125
+        ],
+        [
+          0.8890625,
+          0.27916667,
+          1.0,
+          0.51875
+        ]
+      ]
+    },
+    {
+      "sample_id": "10958c945049f045",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.0,
+          0.0,
+          0.36671177,
+          0.4120482
+        ],
+        [
+          0.062246278,
+          0.19277108,
+          0.9350474,
+          0.84819275
+        ]
+      ]
+    },
+    {
+      "sample_id": "f1ea3d7aa0dcdb58",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.029411765,
+          0.0088691795,
+          0.9705882,
+          0.902439
+        ]
+      ]
+    },
+    {
+      "sample_id": "693becce4647dedb",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.034375,
+          0.35,
+          0.9390625,
+          0.9125
+        ]
+      ]
+    },
+    {
+      "sample_id": "0104cba3ff87376c",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.029968454,
+          0.04752066,
+          0.9621451,
+          0.96487606
+        ],
+        [
+          0.6719243,
+          0.045454547,
+          1.0,
+          0.3264463
+        ]
+      ]
+    },
+    {
+      "sample_id": "ee57ee7a37093f05",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.071875,
+          0.20208333,
+          0.9078125,
+          0.84791666
+        ],
+        [
+          0.9078125,
+          0.225,
+          1.0,
+          0.525
+        ]
+      ]
+    },
+    {
+      "sample_id": "060cb181e7f669c3",
+      "group": "positive",
+      "boxes_xyxy_normalized": [
+        [
+          0.20029455,
+          0.45353982,
+          0.8910162,
+          0.9867257
+        ]
+      ]
+    },
+    {
+      "sample_id": "364a5583d79ef608",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "6642e26e4091d053",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "01d3fdb0f6383edb",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "216489e992cce2b6",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "700ad39bc002d65e",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "e4ad97fd352da006",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "34af2d63ec69261a",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "6541dbcf83441e43",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "fcc5fd729f29b5e0",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "ef00a76ca0820e42",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "e54c2dec767e43f0",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "1655cdcc107c3f6e",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "318e12be63daa7bb",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "3f410db96a0566c5",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "9920a2461a06392e",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "4268153a00fc2dd8",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "a2e84350712351b7",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "c7d1dcc476ce88b2",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "b48ad51e692bf8d1",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "f2a54788d0ca6008",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "2d4d36eeb26981c3",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "5e0ea9f7197c54ba",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "046ba24119dc2170",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "c36edfa89dc8accd",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "8b3cbd186fbe298e",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "757907957c2118c8",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "2ae7b29752f82465",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "122804d032b58390",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "37086150ba966f44",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "1669479168968bcc",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "2c0e54cb2dcad01d",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "af150499cf1c1882",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "ca11ed43e49ca797",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "4a8e4f568acdb662",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "3c78834c26d49ab1",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "3746d405af93fc6b",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "cba62e6391b8d6e1",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "45a9d4201b38e7dc",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "6f7538ea0481817d",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    },
+    {
+      "sample_id": "c7aef96c788ceba8",
+      "group": "verified_negative",
+      "boxes_xyxy_normalized": []
+    }
+  ]
+}

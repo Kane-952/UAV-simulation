@@ -1,0 +1,28 @@
+plan,id,task,role,ready,start,finish,queue_days,after
+one_reviewer,W01,Freeze change scope,Program,1,1,1,0,
+one_reviewer,W02,Verify proposed holdout images,Data,2,2,3,0,W01
+one_reviewer,W03,Freeze paired test fixtures,Software,2,2,3,0,W01
+one_reviewer,W04,Confirm independent reviewer,Program,2,2,2,0,W01
+one_reviewer,W05,Check labels and sample provenance,QA,4,4,5,0,W02 W04
+one_reviewer,W06,Recheck the batch contract,QA,4,6,6,2,W03 W04
+one_reviewer,W07,Compare model settings,Vision,7,7,7,0,W05 W06
+one_reviewer,W08,Verify mission handoff,Integration,8,8,8,0,W07
+one_reviewer,W09,Decide on CR-01,Program,9,9,9,0,W08
+two_reviewers,W01,Freeze change scope,Program,1,1,1,0,
+two_reviewers,W02,Verify proposed holdout images,Data,2,2,3,0,W01
+two_reviewers,W03,Freeze paired test fixtures,Software,2,2,3,0,W01
+two_reviewers,W04,Confirm independent reviewer,Program,2,2,2,0,W01
+two_reviewers,W05,Check labels and sample provenance,QA,4,4,5,0,W02 W04
+two_reviewers,W06,Recheck the batch contract,QA,4,4,4,0,W03 W04
+two_reviewers,W07,Compare model settings,Vision,6,6,6,0,W05 W06
+two_reviewers,W08,Verify mission handoff,Integration,7,7,7,0,W07
+two_reviewers,W09,Decide on CR-01,Program,8,8,8,0,W08
+sample_delay,W01,Freeze change scope,Program,1,1,1,0,
+sample_delay,W02,Verify proposed holdout images,Data,2,2,5,0,W01
+sample_delay,W03,Freeze paired test fixtures,Software,2,2,3,0,W01
+sample_delay,W04,Confirm independent reviewer,Program,2,2,2,0,W01
+sample_delay,W05,Check labels and sample provenance,QA,6,6,7,0,W02 W04
+sample_delay,W06,Recheck the batch contract,QA,4,4,4,0,W03 W04
+sample_delay,W07,Compare model settings,Vision,8,8,8,0,W05 W06
+sample_delay,W08,Verify mission handoff,Integration,9,9,9,0,W07
+sample_delay,W09,Decide on CR-01,Program,10,10,10,0,W08

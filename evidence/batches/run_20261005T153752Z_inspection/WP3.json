@@ -1,0 +1,114 @@
+{
+  "schema_version": "inspection-result/1.0",
+  "exported_at": "2026-10-05T15:38:51.270+00:00",
+  "record_count": 1,
+  "detection_count": 0,
+  "evidence_boundary": "AI candidates. No campus acquisition or synchronous flight is implied.",
+  "results": [
+    {
+      "schema_version": "inspection-result/1.0",
+      "sample_id": "001a794d1865ee47",
+      "image_path": "ai/data/images/001a794d1865ee47.jpg",
+      "image_sha256": "ef108c37f010f2864eaa4b1935533d88dd5d183cd7f2677a0728d3b3fee62c46",
+      "timestamp": "2026-10-05T15:38:51.134+00:00",
+      "timestamp_semantics": "actual inference start UTC; acquisition time unknown",
+      "detections": [],
+      "reviewed": false,
+      "review_status": "PENDING",
+      "review_history": [],
+      "run_id": "run_20261005T153752Z_inspection:WP3",
+      "evidence_type": "REAL SOFTWARE RESULT",
+      "inspection_fact_status": "AI CANDIDATE; HUMAN REVIEW PENDING",
+      "model": {
+        "model_id": "ultralytics/yolov5 yolov5n v7.0 published ONNX",
+        "weights_path": "ai/models/yolov5n-v7.0.onnx",
+        "weights_sha256": "04f0e55c26f58d17145b36045780fe1250d5bd2187543e11568e5141d05b3262",
+        "configuration_path": "configs/ai_config.json",
+        "configuration_sha256": "287e5e0cbf4e5cb614c32c305033b79bd615ee14aabaea41856fa54f0fae196a",
+        "input": {
+          "name": "images",
+          "shape": [
+            1,
+            3,
+            640,
+            640
+          ],
+          "dtype": "tensor(float16)"
+        },
+        "output": {
+          "name": "output0",
+          "shape": [
+            1,
+            25200,
+            85
+          ],
+          "dtype": "tensor(float16)"
+        },
+        "runtime": "ONNX Runtime",
+        "runtime_version": "1.30.0",
+        "providers": [
+          "CPUExecutionProvider"
+        ],
+        "numpy_version": "2.3.5",
+        "pillow_version": "12.3.0",
+        "preprocessing": "RGB float32/255 NCHW; cast to actual model input dtype; square 114 letterbox; Pillow BILINEAR",
+        "normalization_dtype": "float32",
+        "postprocessing_dtype": "float32",
+        "detection_layout": "[cx,cy,w,h,objectness,80 class scores]; best class; objectness × class score; class-aware NMS",
+        "model_reference": "https://github.com/ultralytics/yolov5/releases/tag/v7.0"
+      },
+      "thresholds": {
+        "confidence": 0.25,
+        "nms_iou": 0.45,
+        "max_detections": 300
+      },
+      "image_size": {
+        "width": 1024,
+        "height": 614
+      },
+      "preprocessing": {
+        "original_width": 1024,
+        "original_height": 614,
+        "input_size": 640,
+        "scale": 0.625,
+        "pad_left": 0,
+        "pad_top": 128,
+        "resized_width": 640,
+        "resized_height": 384,
+        "interpolation": "Pillow BILINEAR",
+        "fill_rgb": [
+          114,
+          114,
+          114
+        ],
+        "auto": false,
+        "exif_orientation_applied": true
+      },
+      "actual_input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "actual_input_dtype": "float16",
+      "actual_output_shape": [
+        1,
+        25200,
+        85
+      ],
+      "actual_output_dtype": "float16",
+      "postprocessing_dtype": "float32",
+      "inference_seconds": 0.09743729999991046,
+      "workflow_context": {
+        "mission_source": "PX4_SITL",
+        "ai_source": "INDEPENDENT_PUBLIC_SAMPLE",
+        "waypoint_id": "WP3",
+        "flight_run_id": "run_20261005T153752Z_inspection",
+        "integration_level": "WORKFLOW ONLY",
+        "gazebo_camera_capture": false,
+        "sensor_synchronized": false,
+        "configuration_run_id_override": "run_20261005T153752Z_inspection:WP3"
+      }
+    }
+  ]
+}

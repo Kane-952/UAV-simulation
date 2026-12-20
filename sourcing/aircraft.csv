@@ -1,0 +1,52 @@
+id,route,item,units,basis,currency,unit_reference,confirm,source,label_zh
+AIR-A01,A,Holybro S500 V2 ARF 30062,1,Catalog,USD,259.00,Frame with PDB plus 2216 KV920 motors and 20 A ESCs and 1045 propellers,https://holybro.com/products/s500-v2-kit,机架和动力套装
+AIR-A02,A,Pixhawk 6C aluminum + analog PM02 V3 11055+15010,1,Catalog,USD,227.99,Require data cables and isolation hardware for this revision,https://holybro.com/products/pixhawk-6c,飞控及模拟电源模块
+AIR-A03,A,Holybro M10 primary GPS 12040,1,Catalog,USD,43.99,Standard ten-pin GPS1 with compatible lead and mast,https://holybro.com/products/m10-gps,主卫星定位模块与支架
+AIR-A04,A,RunCam 5 Orange RUNCAM5-OR,1,Catalog,USD,129.99,Self-powered MP4 recorder with a tested sample clip,https://runcam.com/products/runcam-5-orange,独立录像机
+AIR-A05,A,FlySky FS-i6S + FS-iA6B,1,Retail,USD,90.99,Verify domestic radio approval and common PPM or SBUS mode with cable,https://www.getfpv.com/radios/radio-controllers/flysky-fs-i6s-10ch-2-4ghz-afhds-2a-radio-transmitter-w-fs-ia6b-receiver.html,遥控器与接收机
+AIR-A06,A,Gens ace GEA334S45T3GT 4S 3300 mAh 45C,2,Retail,USD,60.29,Confirm native XT60 and polarity plus installed dimensions and balance connector,https://www.genstattu.com/gens-ace-3300mah-4s-45c-14-8v-lipo-battery-xt60-ec3-deans-air-classic/,主用和备用电池
+AIR-A07,A,SkyRC B6ACneo SK-100200,1,Retail,USD,46.59,Confirm local plug and XT60 charge lead plus 4S balance port,https://www.monkeyhobby.com/new-skyrc-b6acneo-smart-charger-dc-200w-ac-60w-battery-balance-charger-b6ac-neo-sk-100200-upgraded-for-b6ac-v2/,平衡充电器
+AIR-A08,A,Application-specific mount kit and independent retention,1,Quote,,,Require exact S500 V2 interface and camera cradle assembly evidence or reject substitution,https://holybro.com/products/s500-v2-kit,成品相机座与独立防脱
+AIR-A09,A,Identification hardware and service,1,Quote,,,Confirm producer and model binding plus activation and both broadcast and network identification,https://www.amovlab.com/news/detail?id=428,运行识别设备及服务
+AIR-A10,A,Logging and image transfer set,1,Quote,,,One U3 microSD up to 128 GB for video plus compatible flight log card and reader,https://runcam.com/products/runcam-5-orange,相机卡、日志卡和读卡器
+AIR-A11,A,Control and ground link accessories,1,Quote,,,Transmitter cells plus spare set and USB data cable and receiver harness and local control link,https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-ports,遥控供电、线束与监测链路
+AIR-A12,A,Small parts and spares,1,Quote,,,Spare straps and spare fasteners and service cables,https://holybro.com/products/s500-v2-kit,绑带、紧固件与维修备件
+AIR-A13,A,Integration and inspection tools,1,Quote,,,Suitable drivers and scales and caliper and meter plus battery handling equipment,Project allowance,装配、称量与电气检查工具
+AIR-A14,A,Flight operations provision,1,Quote,,,Review and flight support plus site and applicable insurance and paperwork,Project allowance,场地、合适操控人员与保险
+AIR-A15,A,Holybro 1045 propeller set 530084,1,Catalog,USD,11.59,Two pairs of compatible spare propellers for S500 V2,https://holybro.com/products/spare-parts-s500-v2-kit?variant=41591094313149,两对备用桨
+AIR-R01,R,Holybro S500 V2 ARF 30062,1,Catalog,USD,259.00,Frame with PDB plus 2216 KV920 motors and 20 A ESCs and 1045 propellers,https://holybro.com/products/s500-v2-kit,机架和动力套装
+AIR-R02,R,Pixhawk 6C aluminum + analog PM02 V3 11055+15010,1,Catalog,USD,227.99,Require data cables and isolation hardware for this revision,https://holybro.com/products/pixhawk-6c,飞控及模拟电源模块
+AIR-R03,R,Holybro M10 primary GPS 12040,1,Catalog,USD,43.99,Standard ten-pin GPS1 with compatible lead and mast,https://holybro.com/products/m10-gps,主卫星定位模块与支架
+AIR-R04,R,RealSense Depth Camera D435,1,Catalog,USD,314.00,Confirm RGB stream and USB 3 cable plus exact mounting holes and clearance,https://www.realsenseai.com/stereo-depth-cameras/,USB 3 深度相机
+AIR-R05,R,FlySky FS-i6S + FS-iA6B,1,Retail,USD,90.99,Verify domestic radio approval and common PPM or SBUS mode with cable,https://www.getfpv.com/radios/radio-controllers/flysky-fs-i6s-10ch-2-4ghz-afhds-2a-radio-transmitter-w-fs-ia6b-receiver.html,遥控器与接收机
+AIR-R06,R,Gens ace GEA334S45T3GT 4S 3300 mAh 45C,2,Retail,USD,60.29,Confirm native XT60 and polarity plus installed dimensions and balance connector,https://www.genstattu.com/gens-ace-3300mah-4s-45c-14-8v-lipo-battery-xt60-ec3-deans-air-classic/,主用和备用电池
+AIR-R07,R,SkyRC B6ACneo SK-100200,1,Retail,USD,46.59,Confirm local plug and XT60 charge lead plus 4S balance port,https://www.monkeyhobby.com/new-skyrc-b6acneo-smart-charger-dc-200w-ac-60w-battery-balance-charger-b6ac-neo-sk-100200-upgraded-for-b6ac-v2/,平衡充电器
+AIR-R08,R,Holybro Depth Camera Mount 31110,1,Catalog,USD,10.59,Confirm rail and D435 revision plus stock as two storefront entries differ,https://holybro.com/products/depth-camera-mount,原厂导轨相机支架
+AIR-R09,R,Identification hardware and service,1,Quote,,,Confirm producer and model binding plus activation and both broadcast and network identification,https://www.amovlab.com/news/detail?id=428,运行识别设备及服务
+AIR-R10,R,Computer storage and image transfer kit,1,Quote,,,Boot and data microSD plus compatible flight log card and reader and spare data cable,Project allowance,系统卡、日志卡与数据交接
+AIR-R11,R,Control and ground link accessories,1,Quote,,,Transmitter cells plus spare set and USB data cable and receiver harness and local control link,https://docs.holybro.com/autopilot/pixhawk-6c/pixhawk-6c-ports,遥控供电、线束与监测链路
+AIR-R12,R,Small parts and spares,1,Quote,,,Spare straps and spare fasteners and service cables,https://holybro.com/products/s500-v2-kit,绑带、紧固件与维修备件
+AIR-R13,R,Integration and inspection tools,1,Quote,,,Suitable drivers and scales and caliper and meter plus battery handling equipment,Project allowance,装配、称量与电气检查工具
+AIR-R14,R,Flight operations provision,1,Quote,,,Review and flight support plus site and applicable insurance and paperwork,Project allowance,场地、合适操控人员与保险
+AIR-R15,R,Holybro 1045 propeller set 530084,1,Catalog,USD,11.59,Two pairs of compatible spare propellers for S500 V2,https://holybro.com/products/spare-parts-s500-v2-kit?variant=41591094313149,两对备用桨
+AIR-R16,R,Carrier set for onboard computer and camera,1,Quote,,,Verify S500 rails and supplied platform and 31067 if required plus standoffs and retention and cooling,https://holybro.com/products/spare-parts-s500-v2-kit?variant=41591094378685,电脑托板、导轨、固定与散热
+AIR-R17,R,Raspberry Pi 4 Model B 4 GB candidate,1,Quote,,,Confirm USB 3 RGB acquisition on target OS and logging under load before flight integration,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/,机载电脑候选
+AIR-R18,R,Regulated payload power and wiring,1,Quote,,,Supplier to validate load budget including camera and isolated faults and connector retention and protection,https://www.raspberrypi.com/products/raspberry-pi-4-model-b/specifications/,任务端稳压电源及保护线束
+AIR-B01,B,AMOV P450 current RGB package,1,Quote,,,Exact hardware and firmware revision with documented imaging samples,https://www.amovlab.com/news/detail?id=265,科研平台标准 RGB 套装
+AIR-B02,B,Airframe and power package,1,Quote,,,Itemize motors and ESCs and matched props plus their spare set and distribution,https://www.amovlab.com/news/detail?id=265,机架动力与备桨
+AIR-B03,B,Navigation and control,1,Quote,,,Confirm autopilot firmware and GNSS compass and external ports and manual takeover,https://www.amovlab.com/news/detail?id=265,飞控、定位与手动接管
+AIR-B04,B,Control and data link,1,Quote,,,Transmitter receiver video and telemetry links plus regional approvals and cable kit,https://www.amovlab.com/news/detail?id=265,遥控、图传、数传与线束
+AIR-B05,B,Camera and onboard compute,1,Quote,,,Select standard RGB mode with mount and compatible computer and verify export format,https://www.amovlab.com/news/detail?id=265,原配相机、支架与机载电脑
+AIR-B06,B,Batteries plus charger and accessories,1,Quote,,,Two matched flight batteries plus charger and mains supply and control power,https://www.amovlab.com/news/detail?id=265,双电池、充电与遥控供电
+AIR-B07,B,Storage and integration support,1,Quote,,,Cards and readers and system image and log export plus parts and operator training,https://www.amovlab.com/news/detail?id=265,存储、镜像、日志及培训
+AIR-B08,B,China registration and identification,1,Quote,,,Confirm the supplied system revision supports activation and both identification modes,https://www.amovlab.com/news/detail?id=428,登记激活及运行识别
+AIR-B09,B,Flight operations provision,1,Quote,,,Review and flight support plus site and applicable insurance and paperwork,Project allowance,场地、合适操控人员与保险
+AIR-C01,C,DJI Matrice 4E Plus Combo CN,1,Catalog,CNY,31576.00,Confirm one aircraft and controller plus one battery and hub and charger and card,https://store.dji.com/cn/product/dji-matrice-4e-plus-combo?from=site-nav&set_region=CN&site=brandsite,国行机体、遥控与充电套装
+AIR-C02,C,DJI AL1 spotlight,1,Catalog,CNY,1999.00,Confirm bracket and screws plus authorized configuration and firmware,https://store.dji.com/cn/product/dji-al1-spotlight?vid=180021,随动照明模块与安装件
+AIR-C03,C,Additional flight battery and prop spares,1,Quote,,,One additional compatible pack and matched spare props after checking box list,https://store.dji.com/cn/product/dji-matrice-4e-plus-combo?from=site-nav&set_region=CN&site=brandsite,第二块飞行电池及缺少的备桨
+AIR-C04,C,Transfer and records,1,Quote,,,Reader and compatible storage plus controller and aircraft data leads,https://store.dji.com/cn/product/dji-matrice-4e-plus-combo?from=site-nav&set_region=CN&site=brandsite,存储、读卡与数据线
+AIR-C05,C,Flight operations provision,1,Quote,,,Registration and identification service if needed plus pilot and site and insurance,Project allowance,登记、场地、操作与保险
+AIR-D01,D,DJI Mini 5 Pro standard CN with RC-N3,1,Catalog,CNY,4788.00,Confirm one battery and original controller plus compatible phone and cable,https://store.dji.com/cn/product/dji-mini-5-pro?from=store_homepage&set_region=CN,国行原厂取景套装
+AIR-D02,D,Power and endurance accessories,1,Quote,,,Compatible charger and one spare matching battery plus check supplied prop spares,https://store.dji.com/cn/product/dji-mini-5-pro?from=store_homepage&set_region=CN,充电器、备用电池与桨
+AIR-D03,D,Display and transfer,1,Quote,,,Compatible phone and app plus transfer cable and ground computer,https://store.dji.com/cn/product/dji-mini-5-pro?from=store_homepage&set_region=CN,手机、应用、数据线与电脑
+AIR-D04,D,Flight operations provision,1,Quote,,,Registration and identification service if needed plus pilot and site and insurance,Project allowance,登记、场地、操作与保险
